@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using System;
+using UnityEngine.UIElements;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -15,26 +16,47 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float jumpBufferDuration;
     [SerializeField] private float coyoteTimeDuration;
     [SerializeField] private float maxYVelocity;
-    [SerializeField] private Rect playerHitBox;
+    private BoxCollider2D boxCollider;
     
-
+    
     private Vector2 _movement;
     private bool _isGrounded;
-    private float _koyoteTimer;
+    private float _coyoteTimer;
     private float _jumpBufferTimer;
     private float _yVelocity;
     private float _directionX;
     
+
+    private void Start()
+    {
+        boxCollider = GetComponent<BoxCollider2D>();
+    }
+
+    private void Update()
+    {
+        UpdateMovementTimer();
+    }
+
+    private void UpdateMovementTimer()
+    {
+        if (_jumpBufferTimer > 0) _jumpBufferTimer -= Time.deltaTime;
+        if (_coyoteTimer <= 0) return;
+        _coyoteTimer -= Time.deltaTime;
+        if (_coyoteTimer >= 0) return;
+        _coyoteTimer = 0;
+        _isGrounded = false;
+    }
+
     // Update is called once per frame
-    void Update()
+    void FixedUpdate()
     {
         _yVelocity = Math.Min(maxYVelocity, _yVelocity + gravity * Time.deltaTime);
-        _movement += new Vector2(_directionX * speed, _yVelocity) * Time.deltaTime;
+        _movement += new Vector2(_directionX * speed, _yVelocity);
         HandleCollisions();
         UpdatePosition();
         ResetMovement();
     }
-
+    
     private void ResetMovement()
     {
         _movement = new Vector2(0, 0);
@@ -55,19 +77,116 @@ public class PlayerMovement : MonoBehaviour
 
     private void HandleYCollisions()
     {
-        if (_movement.y == 0) return;
+        if (_movement.y == 0)
+        {
+            SetGrounded(false);
+            return;
+        }
+        var collisionRect = boxCollider.bounds;
+        collisionRect.center += new Vector3(0, _movement.y, 0);
+        Collider2D[] collisions = Physics2D.OverlapBoxAll(collisionRect.center, collisionRect.size, boxCollider.transform.eulerAngles.z,collisionLayer);
+        if (collisions.Length == 0)
+        {
+            SetGrounded(false);
+            return;
+        }
+        var boxColliderTop = boxCollider.bounds.max.y;
+        var boxColliderBottom = boxCollider.bounds.min.y;
+        var isGrounded = false;
+        foreach (var collision in collisions)
+        {
+            var collidedBottom = collision.bounds.min.y;
+            var collidedTop = collision.bounds.max.y;
+            if (_movement.y > 0 && boxColliderTop <= collidedBottom)
+            {
+                var movementToCollider = collidedBottom - boxColliderTop;
+                if (movementToCollider < _movement.y) _movement.y = movementToCollider;
+                _yVelocity = 0;
+            }
+            else if (_movement.y < 0 && boxColliderBottom >= collidedTop)
+            {
+                var movementToCollider = collidedTop - boxColliderBottom;
+                if (movementToCollider > _movement.y) _movement.y = movementToCollider;
+                isGrounded = true;
+            }
+        }
+        SetGrounded(isGrounded);
     }
 
     private void HandleXCollisions()
     {
         if (_movement.x == 0) return;
-        var collisionRect = playerHitBox;
-        collisionRect.position = playerHitBox.position + new Vector2(_movement.x, 0.0f);
+        var collisionRect = boxCollider.bounds;
+        collisionRect.center += new Vector3(_movement.x, 0, 0);
+        Collider2D[] collisions = Physics2D.OverlapBoxAll(collisionRect.center, collisionRect.size, boxCollider.transform.eulerAngles.z,collisionLayer);
+        var boxColliderRight = boxCollider.bounds.max.x;
+        var boxColliderLeft = boxCollider.bounds.min.x;
+        foreach (var collision in collisions)
+        {
+            var collidedLeft = collision.bounds.min.x;
+            var collidedRight = collision.bounds.max.x;
+            if (_movement.x > 0 && boxColliderRight <= collidedLeft)
+            {
+                var movementToCollider = collidedLeft - boxColliderRight;
+                if (movementToCollider < _movement.x) _movement.x = movementToCollider;
+            }
+            else if (_movement.x < 0 && boxColliderLeft >= collidedRight)
+            {
+                var movementToCollider = collidedRight - boxColliderLeft;
+                if (movementToCollider > _movement.x) _movement.x = movementToCollider;
+            }
+        }
     }
 
     public void OnMovement(InputAction.CallbackContext context)
     {
         Vector2 moveInput = context.ReadValue<Vector2>();
         _directionX = moveInput.x;
+    }
+
+    public void OnJump(InputAction.CallbackContext context)
+    {
+        if (!_isGrounded && _coyoteTimer <= 0)
+        {
+            _jumpBufferTimer = jumpBufferDuration;
+            return;
+        }
+
+        _coyoteTimer = 0;
+        SetGrounded(false, true);
+        _yVelocity = jumpForce;
+    }
+
+    private void SetGrounded(bool value, bool isJumping = false)
+    {
+        if (value) _yVelocity = 0;
+        if (value == _isGrounded || _coyoteTimer > 0) return;
+
+        var fellOffEdge = !value && !isJumping;
+        if (fellOffEdge)
+        {
+            _coyoteTimer = coyoteTimeDuration;
+            return;
+        }
+
+        _isGrounded = value;
+        _coyoteTimer = 0;
+
+        if (!value || _jumpBufferTimer <= 0) return;
+        _jumpBufferTimer = 0;
+        Jump();
+    }
+
+    private void Jump()
+    {
+        if (!_isGrounded && _coyoteTimer <= 0)
+        {
+            _jumpBufferTimer = jumpBufferDuration;
+            return;
+        }
+
+        _coyoteTimer = 0;
+        SetGrounded(false, true);
+        _yVelocity = jumpForce;
     }
 }
