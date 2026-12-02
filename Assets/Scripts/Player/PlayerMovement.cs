@@ -1,7 +1,8 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using System;
-using UnityEngine.UIElements;
+
+namespace Player;
 
 public class PlayerMovement : MonoBehaviour
 {
@@ -16,20 +17,17 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float jumpBufferDuration;
     [SerializeField] private float coyoteTimeDuration;
     [SerializeField] private float maxYVelocity;
-    private BoxCollider2D boxCollider;
-    
-    
+    private BoxCollider2D _boxCollider;
     private Vector2 _movement;
     private bool _isGrounded;
     private float _coyoteTimer;
     private float _jumpBufferTimer;
     private float _yVelocity;
     private float _directionX;
-    
 
     private void Start()
     {
-        boxCollider = GetComponent<BoxCollider2D>();
+        _boxCollider = GetComponent<BoxCollider2D>();
     }
 
     private void Update()
@@ -47,8 +45,7 @@ public class PlayerMovement : MonoBehaviour
         _isGrounded = false;
     }
 
-    // Update is called once per frame
-    void FixedUpdate()
+    private void FixedUpdate()
     {
         _yVelocity = Math.Min(maxYVelocity, _yVelocity + gravity * Time.deltaTime);
         _movement += new Vector2(_directionX * speed, _yVelocity);
@@ -56,7 +53,7 @@ public class PlayerMovement : MonoBehaviour
         UpdatePosition();
         ResetMovement();
     }
-    
+
     private void ResetMovement()
     {
         _movement = new Vector2(0, 0);
@@ -82,16 +79,23 @@ public class PlayerMovement : MonoBehaviour
             SetGrounded(false);
             return;
         }
-        var collisionRect = boxCollider.bounds;
+
+        var collisionRect = _boxCollider.bounds;
         collisionRect.center += new Vector3(0, _movement.y, 0);
-        Collider2D[] collisions = Physics2D.OverlapBoxAll(collisionRect.center, collisionRect.size, boxCollider.transform.eulerAngles.z,collisionLayer);
+        var collisions = Physics2D.OverlapBoxAll(
+            collisionRect.center,
+            collisionRect.size,
+            _boxCollider.transform.eulerAngles.z,
+            collisionLayer
+        );
         if (collisions.Length == 0)
         {
             SetGrounded(false);
             return;
         }
-        var boxColliderTop = boxCollider.bounds.max.y;
-        var boxColliderBottom = boxCollider.bounds.min.y;
+
+        var boxColliderTop = _boxCollider.bounds.max.y;
+        var boxColliderBottom = _boxCollider.bounds.min.y;
         var isGrounded = false;
         foreach (var collision in collisions)
         {
@@ -110,17 +114,23 @@ public class PlayerMovement : MonoBehaviour
                 isGrounded = true;
             }
         }
+
         SetGrounded(isGrounded);
     }
 
     private void HandleXCollisions()
     {
         if (_movement.x == 0) return;
-        var collisionRect = boxCollider.bounds;
+        var collisionRect = _boxCollider.bounds;
         collisionRect.center += new Vector3(_movement.x, 0, 0);
-        Collider2D[] collisions = Physics2D.OverlapBoxAll(collisionRect.center, collisionRect.size, boxCollider.transform.eulerAngles.z,collisionLayer);
-        var boxColliderRight = boxCollider.bounds.max.x;
-        var boxColliderLeft = boxCollider.bounds.min.x;
+        var collisions = Physics2D.OverlapBoxAll(
+            collisionRect.center,
+            collisionRect.size,
+            _boxCollider.transform.eulerAngles.z,
+            collisionLayer
+        );
+        var boxColliderRight = _boxCollider.bounds.max.x;
+        var boxColliderLeft = _boxCollider.bounds.min.x;
         foreach (var collision in collisions)
         {
             var collidedLeft = collision.bounds.min.x;
@@ -140,7 +150,7 @@ public class PlayerMovement : MonoBehaviour
 
     public void OnMovement(InputAction.CallbackContext context)
     {
-        Vector2 moveInput = context.ReadValue<Vector2>();
+        var moveInput = context.ReadValue<Vector2>();
         _directionX = moveInput.x;
     }
 
