@@ -687,7 +687,7 @@ MonoBehaviour:
     m_Bits: 8
   speed: 0.2
   gravity: -0.4
-  jumpForce: 0.3
+  jumpForce: 0.4
   jumpBufferDuration: 0.2
   coyoteTimeDuration: 0.3
   maxYVelocity: 1
