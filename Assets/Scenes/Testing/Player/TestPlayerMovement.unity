@@ -507,7 +507,7 @@ MonoBehaviour:
     version: 2
     RefIds:
     - rid: -2
-      type: {class: , ns: , asm: }
+      type: {class: '', ns: '', asm: ''}
     - rid: 2799259951970386000
       type: {class: 'Provider2DCache`1[[UnityEngine.Rendering.Universal.Light2DProvider, Unity.RenderPipelines.Universal.2D.Runtime]]', ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data:
@@ -1299,39 +1299,39 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 347293329821602839, guid: 9f8680b39e1f1954b96830ea0ba11366, type: 3}
       propertyPath: m_ActionEvents.Array.data[19].m_ActionName
-      value: 'Mirrored/Move[/Keyboard/w,/Keyboard/upArrow,/Keyboard/s,/Keyboard/downArrow,/Keyboard/a,/Keyboard/leftArrow,/Keyboard/d,/Keyboard/rightArrow]'
+      value: Mirrored/Move[/Keyboard/w,/Keyboard/upArrow,/Keyboard/s,/Keyboard/downArrow,/Keyboard/a,/Keyboard/leftArrow,/Keyboard/d,/Keyboard/rightArrow]
       objectReference: {fileID: 0}
     - target: {fileID: 347293329821602839, guid: 9f8680b39e1f1954b96830ea0ba11366, type: 3}
       propertyPath: m_ActionEvents.Array.data[20].m_ActionName
-      value: 'Mirrored/Look[/Mouse/delta]'
+      value: Mirrored/Look[/Mouse/delta]
       objectReference: {fileID: 0}
     - target: {fileID: 347293329821602839, guid: 9f8680b39e1f1954b96830ea0ba11366, type: 3}
       propertyPath: m_ActionEvents.Array.data[21].m_ActionName
-      value: 'Mirrored/Attack[/Mouse/leftButton,/Keyboard/enter]'
+      value: Mirrored/Attack[/Mouse/leftButton,/Keyboard/enter]
       objectReference: {fileID: 0}
     - target: {fileID: 347293329821602839, guid: 9f8680b39e1f1954b96830ea0ba11366, type: 3}
       propertyPath: m_ActionEvents.Array.data[22].m_ActionName
-      value: 'Mirrored/Interact[/Keyboard/e]'
+      value: Mirrored/Interact[/Keyboard/e]
       objectReference: {fileID: 0}
     - target: {fileID: 347293329821602839, guid: 9f8680b39e1f1954b96830ea0ba11366, type: 3}
       propertyPath: m_ActionEvents.Array.data[23].m_ActionName
-      value: 'Mirrored/Crouch[/Keyboard/c]'
+      value: Mirrored/Crouch[/Keyboard/c]
       objectReference: {fileID: 0}
     - target: {fileID: 347293329821602839, guid: 9f8680b39e1f1954b96830ea0ba11366, type: 3}
       propertyPath: m_ActionEvents.Array.data[24].m_ActionName
-      value: 'Mirrored/Jump[/Keyboard/space]'
+      value: Mirrored/Jump[/Keyboard/space]
       objectReference: {fileID: 0}
     - target: {fileID: 347293329821602839, guid: 9f8680b39e1f1954b96830ea0ba11366, type: 3}
       propertyPath: m_ActionEvents.Array.data[25].m_ActionName
-      value: 'Mirrored/Previous[/Keyboard/1]'
+      value: Mirrored/Previous[/Keyboard/1]
       objectReference: {fileID: 0}
     - target: {fileID: 347293329821602839, guid: 9f8680b39e1f1954b96830ea0ba11366, type: 3}
       propertyPath: m_ActionEvents.Array.data[26].m_ActionName
-      value: 'Mirrored/Next[/Keyboard/2]'
+      value: Mirrored/Next[/Keyboard/2]
       objectReference: {fileID: 0}
     - target: {fileID: 347293329821602839, guid: 9f8680b39e1f1954b96830ea0ba11366, type: 3}
       propertyPath: m_ActionEvents.Array.data[27].m_ActionName
-      value: 'Mirrored/Sprint[/Keyboard/leftShift]'
+      value: Mirrored/Sprint[/Keyboard/leftShift]
       objectReference: {fileID: 0}
     - target: {fileID: 347293329821602839, guid: 9f8680b39e1f1954b96830ea0ba11366, type: 3}
       propertyPath: m_ActionEvents.Array.data[0].m_PersistentCalls.m_Calls.Array.size
