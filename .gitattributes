@@ -16,8 +16,8 @@
 
 # Unity text-serialized files (needs Project Settings -> Editor -> Asset Serialization = Force Text)
 # (*.asset is left out on purpose: a few of them, e.g. LightingData.asset, are binary. Git auto-detects those.)
-*.unity               text
-*.prefab              text
+*.unity               text merge=unityyamlmerge
+*.prefab              text merge=unityyamlmerge
 *.mat                 text
 *.anim                text
 *.controller          text
