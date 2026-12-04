@@ -8,9 +8,6 @@ public class PlayerCollect : MonoBehaviour
     {
         box = GetComponent<BoxCollider2D>();
     }
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-
-    // Update is called once per frame
     void Update()
     {
         Collider2D[] hits = Physics2D.OverlapBoxAll(box.bounds.center, box.bounds.size, 0f);
