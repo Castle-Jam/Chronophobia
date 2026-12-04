@@ -1,0 +1,71 @@
+# .gitattributes for a Unity 2D project
+# Normalize text files in the repository while allowing Git to detect binary files.
+* text=auto
+
+# Windows-only scripts need CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Code
+*.cs        text diff=csharp
+*.shader    text
+*.cginc     text
+*.hlsl      text
+*.asmdef    text
+*.asmref    text
+
+# Unity text-serialized files (needs Project Settings -> Editor -> Asset Serialization = Force Text)
+# (*.asset is left out on purpose: a few of them, e.g. LightingData.asset, are binary. Git auto-detects those.)
+*.unity               text
+*.prefab              text
+*.mat                 text
+*.anim                text
+*.controller          text
+*.overrideController  text
+*.physicsMaterial2D   text
+*.spriteatlas         text
+*.spriteatlasv2       text
+*.mixer               text
+*.inputactions        text
+*.meta                text
+
+# Images
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.gif       binary
+*.psd       binary
+*.tga       binary
+*.tif       binary
+*.tiff      binary
+*.bmp       binary
+*.exr       binary
+*.hdr       binary
+*.ase       binary
+*.aseprite  binary
+
+# Audio
+*.wav       binary
+*.mp3       binary
+*.ogg       binary
+*.aif       binary
+*.aiff      binary
+*.flac      binary
+
+# Fonts, video, misc binaries
+*.ttf       binary
+*.otf       binary
+*.mp4       binary
+*.mov       binary
+*.pdf       binary
+*.zip       binary
+*.7z        binary
+*.dll       binary
+*.so        binary
+*.dylib     binary
+
+# --- Optional: Git LFS (skip for a 48h jam unless you have big audio/art files) ---
+# Every team member must install Git LFS, and the free GitHub LFS quota is small.
+# If you use it, run "git lfs install" once per machine, then uncomment, e.g.:
+# *.wav  filter=lfs diff=lfs merge=lfs -text
+# *.psd  filter=lfs diff=lfs merge=lfs -text
