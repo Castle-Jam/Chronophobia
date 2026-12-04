@@ -17,6 +17,7 @@ namespace Player
         [SerializeField] private float jumpBufferDuration;
         [SerializeField] private float coyoteTimeDuration;
         [SerializeField] private float maxYVelocity;
+        [SerializeField] private bool mirrored;
         private BoxCollider2D _boxCollider;
         private Vector2 _movement;
         private bool _isGrounded;
@@ -24,10 +25,20 @@ namespace Player
         private float _jumpBufferTimer;
         private float _yVelocity;
         private float _directionX;
+        private int moveModifier;
 
         private void Start()
         {
             _boxCollider = GetComponent<BoxCollider2D>();
+
+            if (mirrored)
+            {
+                moveModifier = -1;
+            }
+            else
+            {
+                moveModifier = 1;
+            }
         }
 
         private void Update()
@@ -48,7 +59,7 @@ namespace Player
         private void FixedUpdate()
         {
             _yVelocity = Math.Min(maxYVelocity, _yVelocity + gravity * Time.deltaTime);
-            _movement += new Vector2(_directionX * speed, _yVelocity);
+            _movement += new Vector2(_directionX * speed, _yVelocity) * moveModifier;
             HandleCollisions();
             UpdatePosition();
             ResetMovement();
