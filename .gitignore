@@ -103,9 +103,6 @@ InitTestScene*.unity*
 _Recovery/
 _Recovery*
 
-# Unity meta files
-*aseprite.meta
-
 # IntelliJ files
 .idea/
 
@@ -114,6 +111,7 @@ Thumbs.db
 Thumbs.db.meta
 *.DS_Store
 *.directory
-.vs
 .vscode
 
+# Documents
+/docs/
