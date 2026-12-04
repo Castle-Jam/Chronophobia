@@ -10,7 +10,7 @@ namespace Player
         [SerializeField] private InputActionReference dash;
         [SerializeField] private InputActionReference attack;
         [SerializeField] private InputActionReference direction;
-        [SerializeField] private LayerMask collisionLayer;
+        [SerializeField] public LayerMask collisionLayer;
         [SerializeField] private float speed;
         [SerializeField] private float gravity;
         [SerializeField] private float jumpForce;
@@ -18,21 +18,32 @@ namespace Player
         [SerializeField] private float coyoteTimeDuration;
         [SerializeField] private float maxYVelocity;
         [SerializeField] private bool mirrored;
-        private BoxCollider2D _boxCollider;
-        private Vector2 _movement;
+        public BoxCollider2D _boxCollider;
+        public Vector2 _movement;
         private bool _isGrounded;
         private float _coyoteTimer;
         private float _jumpBufferTimer;
-        private float _yVelocity;
+        public float _yVelocity;
         private float _directionX;
         private int moveModifier;
+        private readonly CollisionDetection _collisionDetection;
+
+        public PlayerMovement()
+        {
+            _collisionDetection = new CollisionDetection(this);
+        }
+
+        public CollisionDetection CollisionDetection
+        {
+            get { return _collisionDetection; }
+        }
 
         private void Start()
         {
             _boxCollider = GetComponent<BoxCollider2D>();
-
+           
             if (mirrored)
-            {
+            { 
                 moveModifier = -1;
             }
             else
@@ -60,7 +71,10 @@ namespace Player
         {
             _yVelocity = Math.Min(maxYVelocity, _yVelocity + gravity * Time.deltaTime);
             _movement += new Vector2(_directionX * speed, _yVelocity) * moveModifier;
-            HandleCollisions();
+            
+            //if (mirrored) Debug.Log(_directionX + "    " + moveModifier);
+
+            CollisionDetection.HandleCollisions();
             UpdatePosition();
             ResetMovement();
         }
@@ -76,93 +90,12 @@ namespace Player
             transform.position += new Vector3(_movement.x, _movement.y, 0.0f);
         }
 
-        private void HandleCollisions()
-        {
-            if (_movement.SqrMagnitude() == 0) return;
-            HandleXCollisions();
-            HandleYCollisions();
-        }
-
-        private void HandleYCollisions()
-        {
-            if (_movement.y == 0)
-            {
-                SetGrounded(false);
-                return;
-            }
-
-            var collisionRect = _boxCollider.bounds;
-            collisionRect.center += new Vector3(0, _movement.y, 0);
-            var collisions = Physics2D.OverlapBoxAll(
-                collisionRect.center,
-                collisionRect.size,
-                _boxCollider.transform.eulerAngles.z,
-                collisionLayer
-            );
-            if (collisions.Length == 0)
-            {
-                SetGrounded(false);
-                return;
-            }
-
-            var boxColliderTop = _boxCollider.bounds.max.y;
-            var boxColliderBottom = _boxCollider.bounds.min.y;
-            var isGrounded = false;
-            foreach (var collision in collisions)
-            {
-                var collidedBottom = collision.bounds.min.y;
-                var collidedTop = collision.bounds.max.y;
-                if (_movement.y > 0 && boxColliderTop <= collidedBottom)
-                {
-                    var movementToCollider = collidedBottom - boxColliderTop;
-                    if (movementToCollider < _movement.y) _movement.y = movementToCollider;
-                    _yVelocity = 0;
-                }
-                else if (_movement.y < 0 && boxColliderBottom >= collidedTop)
-                {
-                    var movementToCollider = collidedTop - boxColliderBottom;
-                    if (movementToCollider > _movement.y) _movement.y = movementToCollider;
-                    isGrounded = true;
-                }
-            }
-
-            SetGrounded(isGrounded);
-        }
-
-        private void HandleXCollisions()
-        {
-            if (_movement.x == 0) return;
-            var collisionRect = _boxCollider.bounds;
-            collisionRect.center += new Vector3(_movement.x, 0, 0);
-            var collisions = Physics2D.OverlapBoxAll(
-                collisionRect.center,
-                collisionRect.size,
-                _boxCollider.transform.eulerAngles.z,
-                collisionLayer
-            );
-            var boxColliderRight = _boxCollider.bounds.max.x;
-            var boxColliderLeft = _boxCollider.bounds.min.x;
-            foreach (var collision in collisions)
-            {
-                var collidedLeft = collision.bounds.min.x;
-                var collidedRight = collision.bounds.max.x;
-                if (_movement.x > 0 && boxColliderRight <= collidedLeft)
-                {
-                    var movementToCollider = collidedLeft - boxColliderRight;
-                    if (movementToCollider < _movement.x) _movement.x = movementToCollider;
-                }
-                else if (_movement.x < 0 && boxColliderLeft >= collidedRight)
-                {
-                    var movementToCollider = collidedRight - boxColliderLeft;
-                    if (movementToCollider > _movement.x) _movement.x = movementToCollider;
-                }
-            }
-        }
-
         public void OnMovement(InputAction.CallbackContext context)
         {
+            if (mirrored) Debug.Log("Hello is this being called?");
             var moveInput = context.ReadValue<Vector2>();
             _directionX = moveInput.x;
+            if (mirrored) Debug.Log(_directionX);
         }
 
         public void OnJump(InputAction.CallbackContext context)
@@ -178,7 +111,7 @@ namespace Player
             _yVelocity = jumpForce;
         }
 
-        private void SetGrounded(bool value, bool isJumping = false)
+        public void SetGrounded(bool value, bool isJumping = false)
         {
             if (value) _yVelocity = 0;
             if (value == _isGrounded || _coyoteTimer > 0) return;
