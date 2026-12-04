@@ -12,13 +12,13 @@ namespace Player
         [SerializeField] private InputActionReference attack;
         [SerializeField] private InputActionReference direction;
         [SerializeField] public LayerMask collisionLayer;
+        [SerializeField] public bool mirrored;
         [SerializeField] private float speed;
         [SerializeField] private float gravity;
         [SerializeField] private float jumpForce;
         [SerializeField] private float jumpBufferDuration;
         [SerializeField] private float coyoteTimeDuration;
         [SerializeField] private float maxYVelocity;
-        [SerializeField] private bool mirrored;
         public readonly List<Bounds> _hitBounds = new();
         public BoxCollider2D _boxCollider;
         public Vector2 _movement;
@@ -68,6 +68,29 @@ namespace Player
             if (_coyoteTimer >= 0) return;
             _coyoteTimer = 0;
             _isGrounded = false;
+        }
+        
+        public void SetMirroredCeilingGrounded(bool grounded)
+        {
+            if (!mirrored) return;
+
+            if (grounded)
+            {
+                _yVelocity = 0f;
+                _isGrounded = true;
+                _coyoteTimer = 0f;
+
+                if (_jumpBufferTimer > 0f)
+                {
+                    _jumpBufferTimer = 0f;
+                    Jump();
+                }
+            }
+            else if (_isGrounded)
+            {
+                _isGrounded = false;
+                _coyoteTimer = coyoteTimeDuration;
+            }
         }
 
         private void FixedUpdate()

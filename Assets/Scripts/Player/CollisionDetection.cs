@@ -57,6 +57,72 @@ namespace Player
 
         private void HandleYCollisions()
         {
+            if (!_playerMovement.mirrored) HandleYCollisionsNormal();
+            if (_playerMovement.mirrored) HandleYCollisionsMirrored();
+        }
+        
+
+
+        private void HandleYCollisionsMirrored()
+        {
+            if (!_playerMovement.mirrored) return;
+
+            if (_playerMovement._movement.y == 0)
+            {
+                _playerMovement.SetMirroredCeilingGrounded(false);
+                return;
+            }
+
+            var collisionRect = _playerMovement._boxCollider.bounds;
+            collisionRect.center += new Vector3(0, _playerMovement._movement.y, 0);
+            var collisions = Physics2D.OverlapBoxAll(
+                collisionRect.center,
+                collisionRect.size,
+                _playerMovement._boxCollider.transform.eulerAngles.z,
+                _playerMovement.collisionLayer
+            );
+
+            if (collisions.Length == 0)
+            {
+                _playerMovement.SetMirroredCeilingGrounded(false);
+                return;
+            }
+
+            var boxColliderTop = _playerMovement._boxCollider.bounds.max.y;
+            var boxColliderBottom = _playerMovement._boxCollider.bounds.min.y;
+            var isCeilingGrounded = false;
+            var hits = GetHitBounds(collisions, collisionRect);
+
+            foreach (var collision in hits)
+            {
+                var collidedBottom = collision.min.y;
+                var collidedTop = collision.max.y;
+
+                // Ceiling check (moving upward into underside of collider) -> sets grounded
+                if (_playerMovement._movement.y > 0 && boxColliderTop <= collidedBottom + _playerMovement._padding)
+                {
+                    var movementToCollider = Mathf.Max(0f, collidedBottom - boxColliderTop);
+                    if (movementToCollider < _playerMovement._movement.y)
+                        _playerMovement._movement.y = movementToCollider;
+                    isCeilingGrounded = true;
+                }
+                // Floor check (moving downward into top of collider) -> stops fall only
+                else if (_playerMovement._movement.y < 0 && boxColliderBottom >= collidedTop - _playerMovement._padding)
+                {
+                    var movementToCollider = Mathf.Min(0f, collidedTop - boxColliderBottom);
+                    if (movementToCollider > _playerMovement._movement.y)
+                        _playerMovement._movement.y = movementToCollider;
+                    _playerMovement._yVelocity = 0;
+                }
+            }
+
+            _playerMovement.SetMirroredCeilingGrounded(isCeilingGrounded);
+        }
+
+        private void HandleYCollisionsNormal()
+        {
+            if (_playerMovement.mirrored) return;  
+            
             if (_playerMovement._movement.y == 0)
             {
                 _playerMovement.SetGrounded(false);
