@@ -1,23 +1,58 @@
 using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using System.Collections.Generic;
+using UnityEngine.Tilemaps;
 
 namespace Player
 {
-  public class CollisionDetection
-  {
-    private PlayerMovement _playerMovement;
+    public class CollisionDetection
+    {
+        private PlayerMovement _playerMovement;
 
         public CollisionDetection(PlayerMovement playerMovement)
         {
             _playerMovement = playerMovement;
         }
 
+
         public void HandleCollisions()
         {
             if (_playerMovement._movement.SqrMagnitude() == 0) return;
             HandleXCollisions();
             HandleYCollisions();
+        }
+
+        private List<Bounds> GetHitBounds(Collider2D[] colliders, Bounds queryBox)
+        {
+            _playerMovement._hitBounds.Clear();
+            foreach (var col in colliders)
+            {
+                if (col.TryGetComponent(out Tilemap tilemap))
+                    AddTileBounds(tilemap, queryBox);
+                else
+                    _playerMovement._hitBounds.Add(col.bounds);
+            }
+            return _playerMovement._hitBounds;
+        }
+
+        private void AddTileBounds(Tilemap tilemap, Bounds queryBox)
+        {
+            var minCell = tilemap.WorldToCell(queryBox.min + new Vector3(_playerMovement._padding, _playerMovement._padding, 0));
+            var maxCell = tilemap.WorldToCell(queryBox.max - new Vector3(_playerMovement._padding, _playerMovement._padding, 0));
+            var size = Vector3.Scale(tilemap.cellSize, tilemap.transform.lossyScale);
+
+            for (var x = minCell.x; x <= maxCell.x; x++)
+            {
+                for (var y = minCell.y; y <= maxCell.y; y++)
+                {
+                    var cell = new Vector3Int(x, y, 0);
+                    if (!tilemap.HasTile(cell)) continue;
+                    if (tilemap.GetColliderType(cell) == Tile.ColliderType.None) continue;
+
+                    _playerMovement._hitBounds.Add(new Bounds(tilemap.GetCellCenterWorld(cell), size));
+                }
+            }
         }
 
         private void HandleYCollisions()
@@ -43,19 +78,20 @@ namespace Player
             var boxColliderTop = _playerMovement._boxCollider.bounds.max.y;
             var boxColliderBottom = _playerMovement._boxCollider.bounds.min.y;
             var isGrounded = false;
-            foreach (var collision in collisions)
+            var hits = GetHitBounds(collisions, collisionRect);
+            foreach (var collision in hits)
             {
-                var collidedBottom = collision.bounds.min.y;
-                var collidedTop = collision.bounds.max.y;
-                if (_playerMovement._movement.y > 0 && boxColliderTop <= collidedBottom)
+                var collidedBottom = collision.min.y;
+                var collidedTop = collision.max.y;
+                if (_playerMovement._movement.y > 0 && boxColliderTop <= collidedBottom + _playerMovement._padding)
                 {
-                    var movementToCollider = collidedBottom - boxColliderTop;
+                    var movementToCollider = Mathf.Max(0f, collidedBottom - boxColliderTop);
                     if (movementToCollider < _playerMovement._movement.y) _playerMovement._movement.y = movementToCollider;
                     _playerMovement._yVelocity = 0;
                 }
-                else if (_playerMovement._movement.y < 0 && boxColliderBottom >= collidedTop)
+                else if (_playerMovement._movement.y < 0 && boxColliderBottom >= collidedTop - _playerMovement._padding)
                 {
-                    var movementToCollider = collidedTop - boxColliderBottom;
+                    var movementToCollider = Mathf.Min(0f, collidedTop - boxColliderBottom);
                     if (movementToCollider > _playerMovement._movement.y) _playerMovement._movement.y = movementToCollider;
                     isGrounded = true;
                 }
@@ -75,21 +111,22 @@ namespace Player
             );
             var boxColliderRight = _playerMovement._boxCollider.bounds.max.x;
             var boxColliderLeft = _playerMovement._boxCollider.bounds.min.x;
-            foreach (var collision in collisions)
+            var hits = GetHitBounds(collisions, collisionRect);
+            foreach (var collision in hits)
             {
-                var collidedLeft = collision.bounds.min.x;
-                var collidedRight = collision.bounds.max.x;
-                if (_playerMovement._movement.x > 0 && boxColliderRight <= collidedLeft)
+                var collidedLeft = collision.min.x;
+                var collidedRight = collision.max.x;
+                if (_playerMovement._movement.x > 0 && boxColliderRight <= collidedLeft + _playerMovement._padding)
                 {
-                    var movementToCollider = collidedLeft - boxColliderRight;
+                    var movementToCollider = Mathf.Max(0f, collidedLeft - boxColliderRight);
                     if (movementToCollider < _playerMovement._movement.x) _playerMovement._movement.x = movementToCollider;
                 }
-                else if (_playerMovement._movement.x < 0 && boxColliderLeft >= collidedRight)
+                else if (_playerMovement._movement.x < 0 && boxColliderLeft >= collidedRight - _playerMovement._padding)
                 {
-                    var movementToCollider = collidedRight - boxColliderLeft;
+                    var movementToCollider = Mathf.Min(0f, collidedRight - boxColliderLeft);
                     if (movementToCollider > _playerMovement._movement.x) _playerMovement._movement.x = movementToCollider;
                 }
             }
         }
-  }
+    }
 }

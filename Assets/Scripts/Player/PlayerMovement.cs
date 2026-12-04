@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -18,8 +19,10 @@ namespace Player
         [SerializeField] private float coyoteTimeDuration;
         [SerializeField] private float maxYVelocity;
         [SerializeField] private bool mirrored;
+        public readonly List<Bounds> _hitBounds = new();
         public BoxCollider2D _boxCollider;
         public Vector2 _movement;
+        public float _padding = 0.02f;
         private bool _isGrounded;
         private float _coyoteTimer;
         private float _jumpBufferTimer;
