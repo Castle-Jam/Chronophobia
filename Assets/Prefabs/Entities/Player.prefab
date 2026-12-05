@@ -2766,11 +2766,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Player.TrapDetection
   _border: {fileID: 0}
   _fadeManager: {fileID: 0}
-<<<<<<< HEAD
   _movement: {fileID: 7189947000637426717}
-=======
-  _movement: {fileID: 91722992721965704}
->>>>>>> 839832b (Level2 finished)
   _mirroredMovement: {fileID: 0}
   _automaticallyFadeInOnSceneLoad: 0
   _automaticFadeStartAlpha: 0
