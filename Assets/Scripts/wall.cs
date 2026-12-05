@@ -10,7 +10,7 @@ public class wall : MonoBehaviour
 
     private void Awake()
     {
-    _source = GetComponent<AudioSource>();
+        _source = GetComponent<AudioSource>();
     }
 
     public void AddCollected()
@@ -28,6 +28,7 @@ public class wall : MonoBehaviour
         yield return new WaitForSeconds(delay);
         _source.Play();
         GetComponent<SpriteRenderer>().enabled = false;
+        GetComponent<BoxCollider2D>().enabled = false;
     }
 
 }
