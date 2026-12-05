@@ -10,7 +10,6 @@ public class collectable : MonoBehaviour
 
     public void Collect(GameObject player)
     {
-        
         collected = true;
         onCollected.Invoke();
         Destroy(gameObject);
