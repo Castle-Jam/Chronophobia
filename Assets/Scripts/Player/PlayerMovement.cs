@@ -234,7 +234,7 @@ namespace Player
 
         public void OnJump(InputAction.CallbackContext context)
         {
-            if (_playerstate == Playerstate.disabled || _playerstate == Playerstate.dashing) return;
+            if (!context.performed || _playerstate == Playerstate.disabled || _playerstate == Playerstate.dashing) return;
             if (!_isGrounded && _coyoteTimer <= 0)
             {
                 _jumpBufferTimer = jumpBufferDuration;
