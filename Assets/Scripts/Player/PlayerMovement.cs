@@ -31,10 +31,21 @@ namespace Player
         private int moveModifier;
         private Vector2 moveInput;
         private readonly CollisionDetection _collisionDetection;
+        private Playerstate _playerstate;
+        private enum Playerstate
+        {
+            moving,
+            dashing,
+            disabled
+        }
         
         [Header("Dash Settings")]
-        [SerializeField] private float DashCooldown;
+        [SerializeField] private float dashCooldown;
         [SerializeField] private float dashSpeed;
+        [SerializeField] private float dashSteps;
+        private int _remainingDashSteps;
+        private Vector2 _dashStepDelta;
+        private float _dashTimer;
 
         
 
@@ -50,6 +61,7 @@ namespace Player
 
         private void Start()
         {
+            _playerstate = Playerstate.moving;
             _boxCollider = GetComponent<BoxCollider2D>();
            
             if (mirrored)
@@ -69,11 +81,18 @@ namespace Player
 
         private void UpdateMovementTimer()
         {
+            if (_dashTimer > 0)
+            {
+                _dashTimer -= Time.deltaTime;
+                if (_dashTimer < 0) _dashTimer = 0;
+            }
+            
             if (_jumpBufferTimer > 0) _jumpBufferTimer -= Time.deltaTime;
             if (_coyoteTimer <= 0) return;
             _coyoteTimer -= Time.deltaTime;
             if (_coyoteTimer >= 0) return;
             _coyoteTimer = 0;
+            
             _isGrounded = false;
         }
         
@@ -102,12 +121,28 @@ namespace Player
 
         public void OnDash(InputAction.CallbackContext context)
         {
-            Debug.Log("We Dash?");
-            Vector2 dashDirection = calculateDashDirection();
-            _movement += dashDirection * dashSpeed * moveModifier;
-            
+            if (!context.performed) return;
+            if (_dashTimer > 0) return;
+            if (_remainingDashSteps > 0) return;
+
+            Vector2 dashDir = calculateDashDirection();
+            if (dashDir == Vector2.zero) return;
+
+            // Mirror horizontal input if needed, keep vertical input as pressed
+            Vector2 directed = new Vector2(dashDir.x * moveModifier, dashDir.y).normalized;
+
+            int steps = Mathf.Max(1, Mathf.RoundToInt(dashSteps));
+            Vector2 totalDash = directed * dashSpeed;
+
+            _dashStepDelta = totalDash / steps;
+            _dashTimer = dashCooldown;
+            _yVelocity = 0f;
+            _remainingDashSteps = steps;
+            _playerstate = Playerstate.dashing;
+
         }
         
+
         public Vector2 calculateDashDirection()
         {
             Vector2 dashDirection = moveInput;
@@ -129,12 +164,40 @@ namespace Player
         
         private void FixedUpdate()
         {
-            _yVelocity = Math.Min(maxYVelocity, _yVelocity + gravity * Time.deltaTime);
+            bool wasDashing = _playerstate == Playerstate.dashing && _remainingDashSteps > 0;
+            if (!(_playerstate == Playerstate.dashing))
+            {
+                _yVelocity = Math.Min(maxYVelocity, _yVelocity + gravity * Time.deltaTime);
+            }
+    
+            if (wasDashing)
+            {
+                DashUpdate();
+                return;
+            }
+
             _movement += new Vector2(_directionX * speed, _yVelocity) * moveModifier;
-            
             CollisionDetection.HandleCollisions();
             UpdatePosition();
             ResetMovement();
+        }
+
+        private void DashUpdate()
+        {
+            if (_remainingDashSteps > 0)
+            {
+                for (int i = 0; i < _remainingDashSteps; i++)
+                {
+                    _movement = _dashStepDelta;
+                    CollisionDetection.HandleCollisions();
+                    UpdatePosition();
+                    Physics2D.SyncTransforms();
+                    ResetMovement();
+                }
+
+                _remainingDashSteps = 0;
+                _playerstate = Playerstate.moving;
+            }
         }
 
         private void ResetMovement()
