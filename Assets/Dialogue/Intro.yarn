@@ -1,0 +1,21 @@
+﻿title: Start
+---
+Don: 1Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam
+Don: 2Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt?
+-> Yes!
+    Don: Okay!
+-> No!
+    Don: Oh man...
+
+Don: 3Lorem ipsum dolor sit amet, consetetur sadipscing elitr.
+Don: 4Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor.
+Don: 5Lorem ipsum dolor sit amet?
+-> Always!
+    Don: Okay Okay!
+-> Never!
+    Don: Interesting...
+
+Don: 6Lorem ipsum dolor sit amet!
+Don: 7Lorem ipsum dolor sit amet, consetetur.
+Don: 8Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed...
+===
