@@ -10,7 +10,6 @@ namespace Player
         [SerializeField] private FadeManager _fadeManager;
         [SerializeField] private PlayerMovement _movement;
         [SerializeField] private PlayerMovement _mirroredMovement;
-        [SerializeField] private string _nextScene;
         [SerializeField] private bool _automaticallyFadeInOnSceneLoad;
         [SerializeField] private float _automaticFadeStartAlpha;
         [SerializeField] private float _automaticFadeEndAlpha;
@@ -36,18 +35,12 @@ namespace Player
 
         }
 
-        private void TryRestart(GameObject hit)
-        {
-
-        }
-
         private IEnumerator HandleRestart()
         {
             BorderChangeAlpha(1);
             _fadeManager.DoFade(_automaticFadeStartAlpha, _automaticFadeEndAlpha, _automaticFadeDuration, _automaticFadeDelayBeforeFade, false);
             yield return new WaitForSeconds(_automaticFadeDelayBeforeFade + _automaticFadeDuration);
-            SceneManager.LoadScene(_nextScene);
-
+            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
         }
         void BorderChangeAlpha(float alpha)
         {

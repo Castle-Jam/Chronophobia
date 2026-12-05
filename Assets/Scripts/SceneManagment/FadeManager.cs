@@ -1,7 +1,6 @@
 using UnityEngine.UI;
 using UnityEngine;
 using System.Collections;
-using System;
 
 namespace Player
 {
