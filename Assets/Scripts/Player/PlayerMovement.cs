@@ -2,7 +2,6 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.Playables;
 
 namespace Player
 {
@@ -31,15 +30,15 @@ namespace Player
         private float _directionX;
         private int moveModifier;
         private Vector2 moveInput;
-        private readonly CollisionDetection _collisionDetection;
         private Playerstate _playerstate;
+
         public enum Playerstate
         {
             moving,
             dashing,
             disabled
         }
-        
+
         [Header("Dash Settings")]
         [SerializeField] private float dashCooldown = 0.5f;
         [SerializeField] private float dashSpeed = 12f;
@@ -48,31 +47,26 @@ namespace Player
         [SerializeField] private float afterimageLifetime = 0.25f;
         [SerializeField] private Color afterimageColor = new Color(1f, 1f, 1f, 0.55f);
         [SerializeField] private SpriteRenderer playerSpriteRenderer;
-        
+
         private float _dashCooldownTimer;
         private float _dashTimeRemaining;
         private float _afterimageSpawnTimer;
         private Vector2 _activeDashDirection;
 
-        
-
         public PlayerMovement()
         {
-            _collisionDetection = new CollisionDetection(this);
+            CollisionDetection = new CollisionDetection(this);
         }
 
-        public CollisionDetection CollisionDetection
-        {
-            get { return _collisionDetection; }
-        }
+        public CollisionDetection CollisionDetection { get; }
 
         private void Start()
         {
             _playerstate = Playerstate.disabled;
             _boxCollider = GetComponent<BoxCollider2D>();
-           
+
             if (mirrored)
-            { 
+            {
                 moveModifier = -1;
             }
             else
@@ -108,7 +102,7 @@ namespace Player
             _coyoteTimer = 0f;
             _isGrounded = false;
         }
-        
+
         public void SetMirroredCeilingGrounded(bool grounded)
         {
             if (!mirrored) return;
@@ -134,9 +128,7 @@ namespace Player
 
         public void OnDash(InputAction.CallbackContext context)
         {
-            if (_playerstate == Playerstate.disabled) return;
-            if (!context.performed) return;
-            if (_dashCooldownTimer > 0f || _dashTimeRemaining > 0f) return;
+            if (_playerstate == Playerstate.disabled || !context.performed || _dashCooldownTimer > 0f || _dashTimeRemaining > 0f) return;
 
             Vector2 dashDir = calculateDashDirection();
             if (dashDir == Vector2.zero) return;
@@ -151,10 +143,10 @@ namespace Player
 
             SpawnAfterimage();
         }
-        
+
         private void SpawnAfterimage()
         {
-            if (playerSpriteRenderer == null || playerSpriteRenderer.sprite == null) return;
+            if (!playerSpriteRenderer || !playerSpriteRenderer.sprite) return;
 
             GameObject ghostObj = new GameObject("DashAfterimage");
             DashAfterimage ghost = ghostObj.AddComponent<DashAfterimage>();
@@ -169,34 +161,31 @@ namespace Player
                 playerSpriteRenderer.sortingOrder - 1
             );
         }
-        
 
         public Vector2 calculateDashDirection()
         {
             Vector2 dashDirection = moveInput;
-            
-                // Round the Axis to either 1, 0 or -1
-                float snapX = MathF.Abs(dashDirection.x) < 0.4f ? 0f : Math.Sign(dashDirection.x);
-                float snapY = MathF.Abs(dashDirection.y) < 0.4f ? 0f : Math.Sign(dashDirection.y);
 
-                dashDirection = new Vector2(snapX, snapY);
+            // Round the Axis to either 1, 0 or -1
+            float snapX = MathF.Abs(dashDirection.x) < 0.4f ? 0f : Math.Sign(dashDirection.x);
+            float snapY = MathF.Abs(dashDirection.y) < 0.4f ? 0f : Math.Sign(dashDirection.y);
 
-                float length = MathF.Sqrt(dashDirection.x * dashDirection.x + dashDirection.y * dashDirection.y);
-                if (length > 0f)
-                {
-                    dashDirection = new Vector2(dashDirection.x / length, dashDirection.y / length);
-                }
+            dashDirection = new Vector2(snapX, snapY);
+
+            float length = MathF.Sqrt(dashDirection.x * dashDirection.x + dashDirection.y * dashDirection.y);
+            if (length > 0f)
+            {
+                dashDirection = new Vector2(dashDirection.x / length, dashDirection.y / length);
+            }
 
             return dashDirection;
         }
-        
+
         private void FixedUpdate()
         {
             if (_playerstate == Playerstate.disabled) return;
-            if (!(_playerstate == Playerstate.dashing))
-            {
+            if (_playerstate != Playerstate.dashing)
                 _yVelocity = Math.Min(maxYVelocity, _yVelocity + gravity * Time.deltaTime);
-            }
 
             DashUpdate();
 
@@ -245,7 +234,7 @@ namespace Player
 
         public void OnJump(InputAction.CallbackContext context)
         {
-            if (_playerstate == Playerstate.disabled) return;
+            if (_playerstate == Playerstate.disabled || _playerstate == Playerstate.dashing) return;
             if (!_isGrounded && _coyoteTimer <= 0)
             {
                 _jumpBufferTimer = jumpBufferDuration;
