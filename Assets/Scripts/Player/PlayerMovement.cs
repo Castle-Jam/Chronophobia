@@ -134,7 +134,7 @@ namespace Player
             if (dashDir == Vector2.zero) return;
 
             // Mirror X just like movement; keep Y as input
-            _activeDashDirection = new Vector2(dashDir.x * moveModifier, dashDir.y).normalized;
+            _activeDashDirection = (new Vector2(dashDir.x, dashDir.y)* moveModifier).normalized;
             _dashTimeRemaining = dashDuration;
             _dashCooldownTimer = dashCooldown;
             _afterimageSpawnTimer = 0f; // Spawn first afterimage immediately

@@ -1,8 +1,18 @@
 using UnityEngine;
+using Player;
 
-public class PlayerCollect : MonoBehaviour
+public class CollisionDetector : MonoBehaviour
 {
     private BoxCollider2D box;
+    public CollisionDetection CollisionDetection { get; set; }
+    private PlayerMovement _playerMovement;
+
+
+    public CollisionDetector()
+    {
+        CollisionDetection = new CollisionDetection(_playerMovement);
+    }
+
 
     private void Awake()
     {
@@ -14,6 +24,7 @@ public class PlayerCollect : MonoBehaviour
 
         foreach (Collider2D hit in hits)
         {
+            // breakableFloor b = hit.GetCom
             collectable c = hit.GetComponent<collectable>();
             if(c != null)
             {
