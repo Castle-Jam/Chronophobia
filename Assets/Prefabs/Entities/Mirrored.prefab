@@ -124,9 +124,13 @@ MonoBehaviour:
   _movement: {x: 0, y: 0}
   _padding: 0.02
   _yVelocity: 0
-  dashCooldown: 0.8
-  dashSpeed: 3
-  dashSteps: 20
+  dashCooldown: 0.5
+  dashSpeed: 5
+  dashDuration: 0.5
+  afterimageInterval: 0.1
+  afterimageLifetime: 0.5
+  afterimageColor: {r: 1, g: 1, b: 1, a: 0.55}
+  playerSpriteRenderer: {fileID: 2639482071158891378}
 --- !u!61 &3164119608963944131
 BoxCollider2D:
   m_ObjectHideFlags: 0

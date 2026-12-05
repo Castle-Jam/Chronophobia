@@ -41,12 +41,18 @@ namespace Player
         }
         
         [Header("Dash Settings")]
-        [SerializeField] private float dashCooldown;
-        [SerializeField] private float dashSpeed;
-        [SerializeField] private float dashSteps;
-        private int _remainingDashSteps;
-        private Vector2 _dashStepDelta;
-        private float _dashTimer;
+        [SerializeField] private float dashCooldown = 0.5f;
+        [SerializeField] private float dashSpeed = 12f;
+        [SerializeField] private float dashDuration = 0.15f;
+        [SerializeField] private float afterimageInterval = 0.03f;
+        [SerializeField] private float afterimageLifetime = 0.25f;
+        [SerializeField] private Color afterimageColor = new Color(1f, 1f, 1f, 0.55f);
+        [SerializeField] private SpriteRenderer playerSpriteRenderer;
+        
+        private float _dashCooldownTimer;
+        private float _dashTimeRemaining;
+        private float _afterimageSpawnTimer;
+        private Vector2 _activeDashDirection;
 
         
 
@@ -82,18 +88,24 @@ namespace Player
 
         private void UpdateMovementTimer()
         {
-            if (_dashTimer > 0)
+            if (_dashCooldownTimer > 0f)
+                _dashCooldownTimer = Mathf.Max(0f, _dashCooldownTimer - Time.deltaTime);
+
+            if (_dashTimeRemaining > 0f)
             {
-                _dashTimer -= Time.deltaTime;
-                if (_dashTimer < 0) _dashTimer = 0;
+                _afterimageSpawnTimer -= Time.deltaTime;
+                if (_afterimageSpawnTimer <= 0f)
+                {
+                    SpawnAfterimage();
+                    _afterimageSpawnTimer = afterimageInterval;
+                }
             }
-            
-            if (_jumpBufferTimer > 0) _jumpBufferTimer -= Time.deltaTime;
-            if (_coyoteTimer <= 0) return;
+
+            if (_jumpBufferTimer > 0f) _jumpBufferTimer -= Time.deltaTime;
+            if (_coyoteTimer <= 0f) return;
             _coyoteTimer -= Time.deltaTime;
-            if (_coyoteTimer >= 0) return;
-            _coyoteTimer = 0;
-            
+            if (_coyoteTimer >= 0f) return;
+            _coyoteTimer = 0f;
             _isGrounded = false;
         }
         
@@ -124,24 +136,38 @@ namespace Player
         {
             if (_playerstate == Playerstate.disabled) return;
             if (!context.performed) return;
-            if (_dashTimer > 0) return;
-            if (_remainingDashSteps > 0) return;
+            if (_dashCooldownTimer > 0f || _dashTimeRemaining > 0f) return;
 
             Vector2 dashDir = calculateDashDirection();
             if (dashDir == Vector2.zero) return;
 
-            // Mirror horizontal input if needed, keep vertical input as pressed
-            Vector2 directed = new Vector2(dashDir.x * moveModifier, dashDir.y).normalized;
-
-            int steps = Mathf.Max(1, Mathf.RoundToInt(dashSteps));
-            Vector2 totalDash = directed * dashSpeed;
-
-            _dashStepDelta = totalDash / steps;
-            _dashTimer = dashCooldown;
+            // Mirror X just like movement; keep Y as input
+            _activeDashDirection = new Vector2(dashDir.x * moveModifier, dashDir.y).normalized;
+            _dashTimeRemaining = dashDuration;
+            _dashCooldownTimer = dashCooldown;
+            _afterimageSpawnTimer = 0f; // Spawn first afterimage immediately
             _yVelocity = 0f;
-            _remainingDashSteps = steps;
             _playerstate = Playerstate.dashing;
 
+            SpawnAfterimage();
+        }
+        
+        private void SpawnAfterimage()
+        {
+            if (playerSpriteRenderer == null || playerSpriteRenderer.sprite == null) return;
+
+            GameObject ghostObj = new GameObject("DashAfterimage");
+            DashAfterimage ghost = ghostObj.AddComponent<DashAfterimage>();
+
+            ghost.Initialize(
+                playerSpriteRenderer.sprite,
+                playerSpriteRenderer.flipX,
+                transform.position,
+                transform.localScale,
+                afterimageColor,
+                afterimageLifetime,
+                playerSpriteRenderer.sortingOrder - 1
+            );
         }
         
 
@@ -167,17 +193,12 @@ namespace Player
         private void FixedUpdate()
         {
             if (_playerstate == Playerstate.disabled) return;
-            bool wasDashing = _playerstate == Playerstate.dashing && _remainingDashSteps > 0;
             if (!(_playerstate == Playerstate.dashing))
             {
                 _yVelocity = Math.Min(maxYVelocity, _yVelocity + gravity * Time.deltaTime);
             }
-    
-            if (wasDashing)
-            {
-                DashUpdate();
-                return;
-            }
+
+            DashUpdate();
 
             _movement += new Vector2(_directionX * speed, _yVelocity) * moveModifier;
             CollisionDetection.HandleCollisions();
@@ -187,18 +208,20 @@ namespace Player
 
         private void DashUpdate()
         {
-            if (_remainingDashSteps > 0)
-            {
-                for (int i = 0; i < _remainingDashSteps; i++)
-                {
-                    _movement = _dashStepDelta;
-                    CollisionDetection.HandleCollisions();
-                    UpdatePosition();
-                    Physics2D.SyncTransforms();
-                    ResetMovement();
-                }
+            if (_dashTimeRemaining <= 0f) return;
 
-                _remainingDashSteps = 0;
+            float stepDt = Mathf.Min(Time.fixedDeltaTime, _dashTimeRemaining);
+            _dashTimeRemaining -= stepDt;
+
+            _movement = _activeDashDirection * dashSpeed * stepDt;
+            CollisionDetection.HandleCollisions();
+            UpdatePosition();
+            Physics2D.SyncTransforms();
+            ResetMovement();
+
+            if (_dashTimeRemaining <= 0f)
+            {
+                _dashTimeRemaining = 0f;
                 _playerstate = Playerstate.moving;
             }
         }

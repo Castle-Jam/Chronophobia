@@ -343,7 +343,11 @@ MonoBehaviour:
   _yVelocity: 0
   dashCooldown: 0.5
   dashSpeed: 5
-  dashSteps: 20
+  dashDuration: 0.5
+  afterimageInterval: 0.1
+  afterimageLifetime: 0.5
+  afterimageColor: {r: 1, g: 1, b: 1, a: 0.55}
+  playerSpriteRenderer: {fileID: 4209198172754894859}
 --- !u!61 &4398818716764834342
 BoxCollider2D:
   m_ObjectHideFlags: 0
