@@ -12,10 +12,11 @@ GameObject:
   - component: {fileID: 2639482071158891378}
   - component: {fileID: 3060697891591492874}
   - component: {fileID: 884055593182343127}
+  - component: {fileID: 6470986083187957825}
   - component: {fileID: 3164119608963944131}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Mirrored
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -116,9 +117,9 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 8
   mirrored: 1
-  speed: 0.05
+  speed: 0.14
   gravity: -0.8
-  jumpForce: 0.4
+  jumpForce: 0.51
   jumpBufferDuration: 0.2
   coyoteTimeDuration: 0.3
   maxYVelocity: 1
@@ -126,14 +127,35 @@ MonoBehaviour:
   _movement: {x: 0, y: 0}
   _padding: 0.02
   _yVelocity: 0
-  dashCooldown: 0.6
+  dashCooldown: 0.8
   dashSpeed: 5
-  dashDuration: 0.5
+  dashDuration: 0.52
   afterimageInterval: 0.1
   afterimageLifetime: 0.5
   afterimageColor: {r: 1, g: 1, b: 1, a: 0.55}
   playerSpriteRenderer: {fileID: 2639482071158891378}
 --- !u!114 &884055593182343127
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 335542539474686601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99d077bd412eb1e478776f01d841346c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player.Damage
+  _border: {fileID: 0}
+  _fadeManager: {fileID: 0}
+  _movement: {fileID: 0}
+  _mirroredMovement: {fileID: 3060697891591492874}
+  _automaticallyFadeInOnSceneLoad: 0
+  _automaticFadeStartAlpha: 0
+  _automaticFadeEndAlpha: 1
+  _automaticFadeDuration: 2
+  _automaticFadeDelayBeforeFade: 2
+--- !u!114 &6470986083187957825
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

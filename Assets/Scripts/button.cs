@@ -45,10 +45,6 @@ public class button : MonoBehaviour
             {
                 return true;
             }
-            else
-            {
-                return false;
-            }
         }
         return false;
     }

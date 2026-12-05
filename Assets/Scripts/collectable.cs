@@ -7,8 +7,6 @@ public class collectable : MonoBehaviour
     [SerializeField] private UnityEvent onCollected;
     private AudioSource _source;
 
-    private bool collected;
-
     private void Awake()
     {
         _source = GetComponent<AudioSource>();
@@ -16,7 +14,6 @@ public class collectable : MonoBehaviour
 
     public void Collect(GameObject player)
     {
-        collected = true;
         _source.Play();
         onCollected.Invoke();
         GetComponent<SpriteRenderer>().enabled = false;     
