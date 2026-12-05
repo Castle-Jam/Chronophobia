@@ -10,6 +10,7 @@ namespace Player
         [SerializeField] private Image _fadeImage;
         [SerializeField] private CanvasGroup _canvasGroup;
         [SerializeField] private PlayerMovement _movement;
+        [SerializeField] private PlayerMovement _mirroredMovement;
         [SerializeField] private bool _automaticallyFadeInOnSceneLoad;
         [SerializeField] private float _automaticFadeStartAlpha;
         [SerializeField] private float _automaticFadeEndAlpha;
@@ -55,7 +56,11 @@ namespace Player
                 _fadeImage.enabled = false;
             }
 
-            if(onSceneLoad) _movement.ChangePlaystate(PlayerMovement.Playerstate.moving);
+            if (onSceneLoad)
+            {
+                _movement.ChangePlaystate(PlayerMovement.Playerstate.moving);
+                _mirroredMovement.ChangePlaystate(PlayerMovement.Playerstate.moving);
+            } 
         }
     }
 }

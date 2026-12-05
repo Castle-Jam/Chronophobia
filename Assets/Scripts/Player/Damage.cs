@@ -9,6 +9,8 @@ namespace Player
         [SerializeField] private GameObject _border;
         [SerializeField] private FadeManager _fadeManager;
         [SerializeField] private PlayerMovement _movement;
+        [SerializeField] private PlayerMovement _mirroredMovement;
+        [SerializeField] private string _nextScene;
         [SerializeField] private bool _automaticallyFadeInOnSceneLoad;
         [SerializeField] private float _automaticFadeStartAlpha;
         [SerializeField] private float _automaticFadeEndAlpha;
@@ -19,17 +21,24 @@ namespace Player
 
         void Awake()
         {
-            if(_movement == null) _movement = GetComponent<PlayerMovement>();
+            if (_movement == null) _movement = GetComponent<PlayerMovement>();
+            if (_mirroredMovement == null) _mirroredMovement = GetComponent<PlayerMovement>();
         }
         void OnTriggerEnter2D(Collider2D other)
         {
-            if (other.gameObject.CompareTag("Trap"))
-            {
-                _movement.ChangePlaystate(PlayerMovement.Playerstate.disabled);
-                if (_fadeCoroutine != null) StopCoroutine(_fadeCoroutine);
+            if (!other.gameObject.CompareTag("Trap")) return;
 
-                _fadeCoroutine = StartCoroutine(HandleRestart());
-            }
+            _movement.ChangePlaystate(PlayerMovement.Playerstate.disabled);
+            _mirroredMovement.ChangePlaystate(PlayerMovement.Playerstate.disabled);
+            if (_fadeCoroutine != null) StopCoroutine(_fadeCoroutine);
+
+            _fadeCoroutine = StartCoroutine(HandleRestart());
+
+        }
+
+        private void TryRestart(GameObject hit)
+        {
+
         }
 
         private IEnumerator HandleRestart()
@@ -37,7 +46,7 @@ namespace Player
             BorderChangeAlpha(1);
             _fadeManager.DoFade(_automaticFadeStartAlpha, _automaticFadeEndAlpha, _automaticFadeDuration, _automaticFadeDelayBeforeFade, false);
             yield return new WaitForSeconds(_automaticFadeDelayBeforeFade + _automaticFadeDuration);
-            SceneManager.LoadScene("TrapTester");
+            SceneManager.LoadScene(_nextScene);
 
         }
         void BorderChangeAlpha(float alpha)

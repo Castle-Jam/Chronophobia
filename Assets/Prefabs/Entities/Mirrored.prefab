@@ -124,7 +124,7 @@ MonoBehaviour:
   _movement: {x: 0, y: 0}
   _padding: 0.02
   _yVelocity: 0
-  dashCooldown: 0.5
+  dashCooldown: 0.6
   dashSpeed: 5
   dashDuration: 0.5
   afterimageInterval: 0.1
