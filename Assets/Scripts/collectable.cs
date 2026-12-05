@@ -11,7 +11,7 @@ public class collectable : MonoBehaviour
 
     private void Awake()
     {
-    _source = GetComponent<AudioSource>();
+        _source = GetComponent<AudioSource>();
     }
 
     public void Collect(GameObject player)
