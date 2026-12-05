@@ -29,7 +29,14 @@ namespace Player
         public float _yVelocity;
         private float _directionX;
         private int moveModifier;
+        private Vector2 moveInput;
         private readonly CollisionDetection _collisionDetection;
+        
+        [Header("Dash Settings")]
+        [SerializeField] private float DashCooldown;
+        [SerializeField] private float dashSpeed;
+
+        
 
         public PlayerMovement()
         {
@@ -93,13 +100,38 @@ namespace Player
             }
         }
 
+        public void OnDash(InputAction.CallbackContext context)
+        {
+            Debug.Log("We Dash?");
+            Vector2 dashDirection = calculateDashDirection();
+            _movement += dashDirection * dashSpeed * moveModifier;
+            
+        }
+        
+        public Vector2 calculateDashDirection()
+        {
+            Vector2 dashDirection = moveInput;
+            
+                // Round the Axis to either 1, 0 or -1
+                float snapX = MathF.Abs(dashDirection.x) < 0.4f ? 0f : Math.Sign(dashDirection.x);
+                float snapY = MathF.Abs(dashDirection.y) < 0.4f ? 0f : Math.Sign(dashDirection.y);
+
+                dashDirection = new Vector2(snapX, snapY);
+
+                float length = MathF.Sqrt(dashDirection.x * dashDirection.x + dashDirection.y * dashDirection.y);
+                if (length > 0f)
+                {
+                    dashDirection = new Vector2(dashDirection.x / length, dashDirection.y / length);
+                }
+
+            return dashDirection;
+        }
+        
         private void FixedUpdate()
         {
             _yVelocity = Math.Min(maxYVelocity, _yVelocity + gravity * Time.deltaTime);
             _movement += new Vector2(_directionX * speed, _yVelocity) * moveModifier;
             
-            //if (mirrored) Debug.Log(_directionX + "    " + moveModifier);
-
             CollisionDetection.HandleCollisions();
             UpdatePosition();
             ResetMovement();
@@ -118,10 +150,8 @@ namespace Player
 
         public void OnMovement(InputAction.CallbackContext context)
         {
-            if (mirrored) Debug.Log("Hello is this being called?");
-            var moveInput = context.ReadValue<Vector2>();
+            moveInput = context.ReadValue<Vector2>();
             _directionX = moveInput.x;
-            if (mirrored) Debug.Log(_directionX);
         }
 
         public void OnJump(InputAction.CallbackContext context)
