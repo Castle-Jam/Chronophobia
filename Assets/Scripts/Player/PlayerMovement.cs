@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Playables;
 
 namespace Player
 {
@@ -32,7 +33,7 @@ namespace Player
         private Vector2 moveInput;
         private readonly CollisionDetection _collisionDetection;
         private Playerstate _playerstate;
-        private enum Playerstate
+        public enum Playerstate
         {
             moving,
             dashing,
@@ -61,7 +62,7 @@ namespace Player
 
         private void Start()
         {
-            _playerstate = Playerstate.moving;
+            _playerstate = Playerstate.disabled;
             _boxCollider = GetComponent<BoxCollider2D>();
            
             if (mirrored)
@@ -121,6 +122,7 @@ namespace Player
 
         public void OnDash(InputAction.CallbackContext context)
         {
+            if (_playerstate == Playerstate.disabled) return;
             if (!context.performed) return;
             if (_dashTimer > 0) return;
             if (_remainingDashSteps > 0) return;
@@ -164,6 +166,7 @@ namespace Player
         
         private void FixedUpdate()
         {
+            if (_playerstate == Playerstate.disabled) return;
             bool wasDashing = _playerstate == Playerstate.dashing && _remainingDashSteps > 0;
             if (!(_playerstate == Playerstate.dashing))
             {
@@ -219,6 +222,7 @@ namespace Player
 
         public void OnJump(InputAction.CallbackContext context)
         {
+            if (_playerstate == Playerstate.disabled) return;
             if (!_isGrounded && _coyoteTimer <= 0)
             {
                 _jumpBufferTimer = jumpBufferDuration;
@@ -261,6 +265,11 @@ namespace Player
             _coyoteTimer = 0;
             SetGrounded(false, true);
             _yVelocity = jumpForce;
+        }
+
+        public void ChangePlaystate(Playerstate state)
+        {
+            _playerstate = state;
         }
     }
 }

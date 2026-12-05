@@ -2,43 +2,51 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using System.Collections;
 
-public class TrapDetection : MonoBehaviour
+namespace Player
 {
-    [SerializeField] private GameObject _border;
-    [SerializeField] private FadeManager _fadeManager;
-    [SerializeField] private bool _automaticallyFadeInOnSceneLoad;
-    [SerializeField] private float _automaticFadeStartAlpha;
-    [SerializeField] private float _automaticFadeEndAlpha;
-    [SerializeField] private float _automaticFadeDuration;
-    [SerializeField] private float _automaticFadeDelayBeforeFade;
-
-    private Coroutine _fadeCoroutine;
-
-
-    void OnTriggerEnter2D(Collider2D other)
+    public class Damage : MonoBehaviour
     {
-        if (other.gameObject.CompareTag("Trap"))
-        {
-            if(_fadeCoroutine != null)  StopCoroutine(_fadeCoroutine);
+        [SerializeField] private GameObject _border;
+        [SerializeField] private FadeManager _fadeManager;
+        [SerializeField] private PlayerMovement _movement;
+        [SerializeField] private bool _automaticallyFadeInOnSceneLoad;
+        [SerializeField] private float _automaticFadeStartAlpha;
+        [SerializeField] private float _automaticFadeEndAlpha;
+        [SerializeField] private float _automaticFadeDuration;
+        [SerializeField] private float _automaticFadeDelayBeforeFade;
 
-            _fadeCoroutine = StartCoroutine(HandleRestart());
+        private Coroutine _fadeCoroutine;
+
+        void Awake()
+        {
+            if(_movement == null) _movement = GetComponent<PlayerMovement>();
         }
-    }
-
-    private IEnumerator HandleRestart()
-    {
-        BorderChangeAlpha(1);
-        _fadeManager.DoFade(_automaticFadeStartAlpha, _automaticFadeEndAlpha, _automaticFadeDuration, _automaticFadeDelayBeforeFade);
-        yield return new WaitForSeconds(_automaticFadeDelayBeforeFade + _automaticFadeDuration);
-        SceneManager.LoadScene("TrapTester");
-        
-    }
-    void BorderChangeAlpha(float alpha)
-    {
-        var spriteRenderer = _border.GetComponentsInChildren<SpriteRenderer>();
-        foreach(var r in spriteRenderer)
+        void OnTriggerEnter2D(Collider2D other)
         {
-            r.color = new Color(r.color.r, r.color.g, r.color.b, alpha);
+            if (other.gameObject.CompareTag("Trap"))
+            {
+                _movement.ChangePlaystate(PlayerMovement.Playerstate.disabled);
+                if (_fadeCoroutine != null) StopCoroutine(_fadeCoroutine);
+
+                _fadeCoroutine = StartCoroutine(HandleRestart());
+            }
+        }
+
+        private IEnumerator HandleRestart()
+        {
+            BorderChangeAlpha(1);
+            _fadeManager.DoFade(_automaticFadeStartAlpha, _automaticFadeEndAlpha, _automaticFadeDuration, _automaticFadeDelayBeforeFade, false);
+            yield return new WaitForSeconds(_automaticFadeDelayBeforeFade + _automaticFadeDuration);
+            SceneManager.LoadScene("TrapTester");
+
+        }
+        void BorderChangeAlpha(float alpha)
+        {
+            var spriteRenderer = _border.GetComponentsInChildren<SpriteRenderer>();
+            foreach (var r in spriteRenderer)
+            {
+                r.color = new Color(r.color.r, r.color.g, r.color.b, alpha);
+            }
         }
     }
 }
