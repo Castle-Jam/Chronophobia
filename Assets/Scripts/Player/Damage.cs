@@ -7,7 +7,6 @@ public class TrapDetection : MonoBehaviour
     [SerializeField] private GameObject _border;
     [SerializeField] private FadeManager _fadeManager;
     [SerializeField] private bool _automaticallyFadeInOnSceneLoad;
-    [SerializeField] private float _delay;
     [SerializeField] private float _automaticFadeStartAlpha;
     [SerializeField] private float _automaticFadeEndAlpha;
     [SerializeField] private float _automaticFadeDuration;
@@ -29,8 +28,8 @@ public class TrapDetection : MonoBehaviour
     private IEnumerator HandleRestart()
     {
         BorderChangeAlpha(1);
-        yield return new WaitForSeconds(_delay);
         _fadeManager.DoFade(_automaticFadeStartAlpha, _automaticFadeEndAlpha, _automaticFadeDuration, _automaticFadeDelayBeforeFade);
+        yield return new WaitForSeconds(_automaticFadeDelayBeforeFade + _automaticFadeDuration);
         SceneManager.LoadScene("TrapTester");
         
     }

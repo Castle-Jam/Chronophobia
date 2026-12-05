@@ -359,6 +359,31 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!1 &751253297 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 335542539474686601, guid: 9f8680b39e1f1954b96830ea0ba11366, type: 3}
+  m_PrefabInstance: {fileID: 1288586138}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &751253314
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 751253297}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99d077bd412eb1e478776f01d841346c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TrapDetection
+  _border: {fileID: 1538262007}
+  _fadeManager: {fileID: 224535774}
+  _automaticallyFadeInOnSceneLoad: 0
+  _delay: 0.5
+  _automaticFadeStartAlpha: 0
+  _automaticFadeEndAlpha: 1
+  _automaticFadeDuration: 2
+  _automaticFadeDelayBeforeFade: 2
 --- !u!1 &931302235
 GameObject:
   m_ObjectHideFlags: 0
@@ -1080,10 +1105,6 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8810068194623731851, guid: 9f8680b39e1f1954b96830ea0ba11366, type: 3}
-      propertyPath: _delay
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 8810068194623731851, guid: 9f8680b39e1f1954b96830ea0ba11366, type: 3}
       propertyPath: _border
       value: 
       objectReference: {fileID: 1538262007}
@@ -1091,10 +1112,18 @@ PrefabInstance:
       propertyPath: _fadeManager
       value: 
       objectReference: {fileID: 224535774}
-    m_RemovedComponents: []
+    - target: {fileID: 8810068194623731851, guid: 9f8680b39e1f1954b96830ea0ba11366, type: 3}
+      propertyPath: _automaticFadeStartAlpha
+      value: 0.5
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 8810068194623731851, guid: 9f8680b39e1f1954b96830ea0ba11366, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 335542539474686601, guid: 9f8680b39e1f1954b96830ea0ba11366, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 751253314}
   m_SourcePrefab: {fileID: 100100000, guid: 9f8680b39e1f1954b96830ea0ba11366, type: 3}
 --- !u!1 &1538262007
 GameObject:
