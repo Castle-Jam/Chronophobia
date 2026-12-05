@@ -1,3 +1,4 @@
+using UnityEngine;
 using UnityEngine.SceneManagement;
 
 namespace SceneManagment
@@ -8,12 +9,13 @@ namespace SceneManagment
     {
         public static void Load(string sceneName)
         {
+            Time.timeScale = 1f; // in case we leave a paused scene
             SceneManager.LoadScene(sceneName);
         }
 
         public static void ReloadCurrent()
         {
-            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+            Load(SceneManager.GetActiveScene().name);
         }
 
         // Loads the next scene in the Build Profile scene list.
@@ -21,10 +23,14 @@ namespace SceneManagment
         public static void LoadNext()
         {
             var nextIndex = SceneManager.GetActiveScene().buildIndex + 1;
-            if (nextIndex < SceneManager.sceneCountInBuildSettings)
-                SceneManager.LoadScene(nextIndex);
-            else
+            if (nextIndex >= SceneManager.sceneCountInBuildSettings)
+            {
                 Load(SceneNames.MainMenu);
+                return;
+            }
+
+            Time.timeScale = 1f;
+            SceneManager.LoadScene(nextIndex);
         }
     }
 }
