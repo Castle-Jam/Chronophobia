@@ -58,7 +58,19 @@ namespace Player
             CollisionDetection = new CollisionDetection(this);
         }
 
+        public bool IsPlayerWalking()
+        {
+            return IsGrounded && _directionX != 0;
+        }
+
         public CollisionDetection CollisionDetection { get; }
+
+        public event Action Jumped;
+        public event Action Dashed;
+        public event Action<bool> WalkingChanged;
+
+        private bool _wasWalking;
+        public bool IsGrounded => _isGrounded; //für sounds
 
         private void Start()
         {
@@ -78,6 +90,14 @@ namespace Player
         private void Update()
         {
             UpdateMovementTimer();
+
+            bool walking = IsPlayerWalking();
+
+            if (walking != _wasWalking)
+            {
+                _wasWalking = walking;
+                WalkingChanged?.Invoke(walking);
+            }
         }
 
         private void UpdateMovementTimer()
@@ -141,7 +161,11 @@ namespace Player
             _yVelocity = 0f;
             _playerstate = Playerstate.dashing;
 
+            Dashed?.Invoke();
+
             SpawnAfterimage();
+
+            Debug.Log("dash");
         }
 
         private void SpawnAfterimage()
@@ -244,6 +268,10 @@ namespace Player
             _coyoteTimer = 0;
             SetGrounded(false, true);
             _yVelocity = jumpForce;
+
+            Jumped?.Invoke();
+
+            Debug.Log("Jump");
         }
 
         public void SetGrounded(bool value, bool isJumping = false)
@@ -277,6 +305,8 @@ namespace Player
             _coyoteTimer = 0;
             SetGrounded(false, true);
             _yVelocity = jumpForce;
+
+            Jumped?.Invoke();
         }
 
         public void ChangePlaystate(Playerstate state)
