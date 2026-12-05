@@ -7696,22 +7696,6 @@ PrefabInstance:
       propertyPath: _mirroredMovement
       value: 
       objectReference: {fileID: 233728418}
-    - target: {fileID: 4398818716764834342, guid: 549642f91bd57654abe55e572badd96e, type: 3}
-      propertyPath: m_Size.x
-      value: 1.0108314
-      objectReference: {fileID: 0}
-    - target: {fileID: 4398818716764834342, guid: 549642f91bd57654abe55e572badd96e, type: 3}
-      propertyPath: m_Size.y
-      value: 1.0108311
-      objectReference: {fileID: 0}
-    - target: {fileID: 4398818716764834342, guid: 549642f91bd57654abe55e572badd96e, type: 3}
-      propertyPath: m_Offset.x
-      value: -0.005415678
-      objectReference: {fileID: 0}
-    - target: {fileID: 4398818716764834342, guid: 549642f91bd57654abe55e572badd96e, type: 3}
-      propertyPath: m_Offset.y
-      value: 0.005415559
-      objectReference: {fileID: 0}
     - target: {fileID: 5004551736816256926, guid: 549642f91bd57654abe55e572badd96e, type: 3}
       propertyPath: m_Name
       value: Player present
