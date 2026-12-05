@@ -1,10 +1,12 @@
 using System;
 using UnityEngine;
+using UnityEngine.Tilemaps;
 
 public class ChandelierGravity : MonoBehaviour
 {
     [SerializeField] private float gravity;
     [SerializeField] private float maxYVelocity;
+    [SerializeField] private Tilemap shatteredChandelierTilemapLayer;
     private float _yVelocity;
     private bool _falling;
     private bool _disabled;
@@ -40,7 +42,7 @@ public class ChandelierGravity : MonoBehaviour
             if (floorHit.collider && !floorHit.collider.CompareTag("Player"))
             {
                 gameObject.SetActive(false);
-                // show glass shard spikes
+                shatteredChandelierTilemapLayer.gameObject.SetActive(true);
             }
 
             _yVelocity = Math.Min(maxYVelocity, _yVelocity + gravity * Time.deltaTime);
