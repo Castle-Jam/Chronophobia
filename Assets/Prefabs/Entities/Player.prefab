@@ -389,6 +389,25 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &8810068194623731851
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 335542539474686601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99d077bd412eb1e478776f01d841346c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TrapDetection
+  _border: {fileID: 0}
+  _fadeManager: {fileID: 0}
+  _automaticallyFadeInOnSceneLoad: 0
+  _automaticFadeStartAlpha: 0
+  _automaticFadeEndAlpha: 1
+  _automaticFadeDuration: 2
+  _automaticFadeDelayBeforeFade: 2
 --- !u!114 &2117778489658798173
 MonoBehaviour:
   m_ObjectHideFlags: 0
