@@ -39,7 +39,7 @@ namespace Player
         {
             BorderChangeAlpha(1);
             _fadeManager.DoFade(_automaticFadeStartAlpha, _automaticFadeEndAlpha, _automaticFadeDuration, _automaticFadeDelayBeforeFade, false);
-            yield return new WaitForSeconds(_automaticFadeDelayBeforeFade + _automaticFadeDuration);
+            yield return new WaitForSeconds(_automaticFadeDelayBeforeFade + _automaticFadeDuration/1.2f);
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
         }
         void BorderChangeAlpha(float alpha)

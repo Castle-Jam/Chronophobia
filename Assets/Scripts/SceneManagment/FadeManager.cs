@@ -17,6 +17,7 @@ namespace Player
         [SerializeField] private float _automaticFadeDelayBeforeFade;
 
         private Coroutine _fadeCoroutine;
+        private bool _oneTime = true; 
 
         private void Awake()
         {
@@ -46,20 +47,22 @@ namespace Player
                 float fadePercentage = timeElapsed / duration;
                 fadePercentage = Mathf.Clamp01(fadePercentage);
                 _canvasGroup.alpha = Mathf.Lerp(startAlpha, endAlpha, fadePercentage);
+                
+                if (onSceneLoad && _canvasGroup.alpha < 0.5f && _oneTime)
+                {
+                    _oneTime = false;
+                    _movement.ChangePlaystate(PlayerMovement.Playerstate.moving);
+                    _mirroredMovement.ChangePlaystate(PlayerMovement.Playerstate.moving);
+                }
                 yield return null;
             }
             _canvasGroup.alpha = endAlpha;
+
 
             if (endAlpha <= 0)
             {
                 _fadeImage.enabled = false;
             }
-
-            if (onSceneLoad)
-            {
-                _movement.ChangePlaystate(PlayerMovement.Playerstate.moving);
-                _mirroredMovement.ChangePlaystate(PlayerMovement.Playerstate.moving);
-            } 
         }
     }
 }

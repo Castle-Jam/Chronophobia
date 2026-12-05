@@ -1109,6 +1109,14 @@ PrefabInstance:
       propertyPath: _fadeManager
       value: 
       objectReference: {fileID: 1052594138}
+    - target: {fileID: 6470986083187957825, guid: 73a69dc84002c794fa6a3b9da4016373, type: 3}
+      propertyPath: _automaticFadeDuration
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 6470986083187957825, guid: 73a69dc84002c794fa6a3b9da4016373, type: 3}
+      propertyPath: _automaticFadeDelayBeforeFade
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1518,11 +1526,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5549985096882111252, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
       propertyPath: m_Size.x
-      value: 62
+      value: 77
       objectReference: {fileID: 0}
     - target: {fileID: 5549985096882111252, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
       propertyPath: m_Size.y
-      value: 33
+      value: 38
       objectReference: {fileID: 0}
     - target: {fileID: 5549985096882111252, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
       propertyPath: m_Origin.x
@@ -1646,11 +1654,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5549985096882111252, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
       propertyPath: m_Tiles.Array.data[13].first.x
-      value: -1
+      value: 60
       objectReference: {fileID: 0}
     - target: {fileID: 5549985096882111252, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
       propertyPath: m_Tiles.Array.data[13].first.y
-      value: 0
+      value: 19
       objectReference: {fileID: 0}
     - target: {fileID: 5549985096882111252, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
       propertyPath: m_Tiles.Array.data[14].first.x
@@ -2133,9 +2141,17 @@ PrefabInstance:
       value: 14
       objectReference: {fileID: 0}
     - target: {fileID: 5549985096882111252, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
+      propertyPath: m_TileAssetArray.Array.data[0].m_Data
+      value: 
+      objectReference: {fileID: 11400000, guid: a2411e41fc99ee749b39a5376af01f1d, type: 2}
+    - target: {fileID: 5549985096882111252, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
       propertyPath: m_TileAssetArray.Array.data[1].m_Data
       value: 
       objectReference: {fileID: 11400000, guid: f48bb55058d926e4fbbaa309c8182f4d, type: 2}
+    - target: {fileID: 5549985096882111252, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
+      propertyPath: m_TileSpriteArray.Array.data[0].m_Data
+      value: 
+      objectReference: {fileID: 21300000, guid: 905814dc8a8064a43a8058a295f546cb, type: 3}
     - target: {fileID: 5549985096882111252, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
       propertyPath: m_TileSpriteArray.Array.data[1].m_Data
       value: 
@@ -2181,6 +2197,10 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5549985096882111252, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
+      propertyPath: m_TileAssetArray.Array.data[0].m_RefCount
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5549985096882111252, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
       propertyPath: m_TileAssetArray.Array.data[1].m_RefCount
       value: 13
       objectReference: {fileID: 0}
@@ -2202,7 +2222,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5549985096882111252, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
       propertyPath: m_Tiles.Array.data[13].second.m_TileIndex
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5549985096882111252, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
       propertyPath: m_Tiles.Array.data[14].second.m_TileIndex
@@ -2466,6 +2486,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5549985096882111252, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
       propertyPath: m_TileMatrixArray.Array.data[1].m_RefCount
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5549985096882111252, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
+      propertyPath: m_TileSpriteArray.Array.data[0].m_RefCount
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5549985096882111252, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
@@ -2834,7 +2858,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5549985096882111252, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
       propertyPath: m_Tiles.Array.data[13].second.m_TileSpriteIndex
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5549985096882111252, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
       propertyPath: m_Tiles.Array.data[14].second.m_TileSpriteIndex
@@ -3418,7 +3442,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7438356706858414548, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
       propertyPath: m_Size.y
-      value: 43
+      value: 49
       objectReference: {fileID: 0}
     - target: {fileID: 7438356706858414548, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
       propertyPath: m_Origin.x
@@ -7638,19 +7662,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7438356706858414548, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
       propertyPath: m_Tiles.Array.data[525].first.x
-      value: 46
+      value: 52
       objectReference: {fileID: 0}
     - target: {fileID: 7438356706858414548, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
       propertyPath: m_Tiles.Array.data[525].first.y
-      value: 20
+      value: 26
       objectReference: {fileID: 0}
     - target: {fileID: 7438356706858414548, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
       propertyPath: m_Tiles.Array.data[526].first.x
-      value: 46
+      value: 52
       objectReference: {fileID: 0}
     - target: {fileID: 7438356706858414548, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
       propertyPath: m_Tiles.Array.data[526].first.y
-      value: 20
+      value: 26
       objectReference: {fileID: 0}
     - target: {fileID: 7438356706858414548, guid: 6c805ff597885ac4085f9a9ea986c9ae, type: 3}
       propertyPath: m_TileAssetArray.Array.data[0].m_RefCount
@@ -10949,10 +10973,6 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 628766812}
     - target: {fileID: 1595430852911277059, guid: 0de88c3dfb0c820478a7a867d745e81a, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1595430852911277059, guid: 0de88c3dfb0c820478a7a867d745e81a, type: 3}
       propertyPath: _mirroredMovement
       value: 
       objectReference: {fileID: 233728418}
@@ -11004,10 +11024,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: FadeManager
       objectReference: {fileID: 0}
-    - target: {fileID: 8155142657333613866, guid: 0de88c3dfb0c820478a7a867d745e81a, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11019,7 +11035,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 1052594137}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: bd0cc209e6f25f941a65311455e6c16b, type: 3}
   m_Name: 
@@ -12271,6 +12287,14 @@ PrefabInstance:
       propertyPath: _mirroredMovement
       value: 
       objectReference: {fileID: 233728418}
+    - target: {fileID: 1661854501894299809, guid: 549642f91bd57654abe55e572badd96e, type: 3}
+      propertyPath: _automaticFadeDuration
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1661854501894299809, guid: 549642f91bd57654abe55e572badd96e, type: 3}
+      propertyPath: _automaticFadeDelayBeforeFade
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5004551736816256926, guid: 549642f91bd57654abe55e572badd96e, type: 3}
       propertyPath: m_Name
       value: Player present
