@@ -61,6 +61,19 @@ namespace Player
             if (_playerMovement.mirrored) HandleYCollisionsMirrored();
         }
         
+        private void CheckBreakableCollisions(Collider2D[] colliders)
+        {
+            if (colliders == null) return;
+
+            for (int i = 0; i < colliders.Length; i++)
+            {
+                if (colliders[i] != null && colliders[i].TryGetComponent(out BreakableFloorCheckers breakable))
+                {
+                    breakable.StartBreakTimer();
+                }
+            }
+        }
+        
 
 
         private void HandleYCollisionsMirrored()
@@ -81,6 +94,8 @@ namespace Player
                 _playerMovement._boxCollider.transform.eulerAngles.z,
                 _playerMovement.collisionLayer
             );
+            
+            CheckBreakableCollisions(collisions);
 
             if (collisions.Length == 0)
             {
@@ -140,11 +155,14 @@ namespace Player
                 _playerMovement.SetGrounded(false);
                 return;
             }
+            
+            CheckBreakableCollisions(collisions);
 
             var boxColliderTop = _playerMovement._boxCollider.bounds.max.y;
             var boxColliderBottom = _playerMovement._boxCollider.bounds.min.y;
             var isGrounded = false;
             var hits = GetHitBounds(collisions, collisionRect);
+            
             foreach (var collision in hits)
             {
                 var collidedBottom = collision.min.y;
@@ -178,6 +196,9 @@ namespace Player
             var boxColliderRight = _playerMovement._boxCollider.bounds.max.x;
             var boxColliderLeft = _playerMovement._boxCollider.bounds.min.x;
             var hits = GetHitBounds(collisions, collisionRect);
+            
+            CheckBreakableCollisions(collisions);
+            
             foreach (var collision in hits)
             {
                 var collidedLeft = collision.min.x;
