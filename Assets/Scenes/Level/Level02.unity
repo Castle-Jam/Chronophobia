@@ -11319,6 +11319,18 @@ PrefabInstance:
       propertyPath: m_Color.r
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5766298840998178247, guid: d0620980ea871b8438438d4d17708c59, type: 3}
+      propertyPath: _border
+      value: 
+      objectReference: {fileID: 895513165}
+    - target: {fileID: 5766298840998178247, guid: d0620980ea871b8438438d4d17708c59, type: 3}
+      propertyPath: _fadeManager
+      value: 
+      objectReference: {fileID: 1052594138}
+    - target: {fileID: 5766298840998178247, guid: d0620980ea871b8438438d4d17708c59, type: 3}
+      propertyPath: _mirroredMovement
+      value: 
+      objectReference: {fileID: 233728418}
     - target: {fileID: 6075636531967957950, guid: d0620980ea871b8438438d4d17708c59, type: 3}
       propertyPath: m_LocalScale.z
       value: 5
