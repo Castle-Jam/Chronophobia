@@ -19,7 +19,7 @@ namespace Player
         [SerializeField] private AudioClip _deathSound;
 
         private Coroutine _fadeCoroutine;
-        private AudioSource source;
+        [SerializeField] private AudioSource source;
 
         void Awake()
         {

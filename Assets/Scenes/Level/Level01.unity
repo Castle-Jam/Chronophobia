@@ -4424,9 +4424,17 @@ PrefabInstance:
       value: OnDash
       objectReference: {fileID: 0}
     - target: {fileID: 7358578267566316059, guid: d9abd27ddd8deb943be46b0f7019c993, type: 3}
+      propertyPath: source
+      value: 
+      objectReference: {fileID: 415164382}
+    - target: {fileID: 7358578267566316059, guid: d9abd27ddd8deb943be46b0f7019c993, type: 3}
       propertyPath: _border
       value: 
       objectReference: {fileID: 1988624041}
+    - target: {fileID: 7358578267566316059, guid: d9abd27ddd8deb943be46b0f7019c993, type: 3}
+      propertyPath: _deathSound
+      value: 
+      objectReference: {fileID: 8300000, guid: b9cf4ad5afe4f134a886cc00bc9c0be7, type: 3}
     - target: {fileID: 7358578267566316059, guid: d9abd27ddd8deb943be46b0f7019c993, type: 3}
       propertyPath: _fadeManager
       value: 
@@ -4455,6 +4463,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 697003dfa605d9540a746736c9fdef25, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+--- !u!82 &415164382 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 39524230760608441, guid: d9abd27ddd8deb943be46b0f7019c993, type: 3}
+  m_PrefabInstance: {fileID: 415164378}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &452840107
 GameObject:
   m_ObjectHideFlags: 0
