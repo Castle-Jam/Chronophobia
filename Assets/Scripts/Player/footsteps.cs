@@ -7,7 +7,9 @@ public class footsteps : MonoBehaviour
     [SerializeField] private AudioClip stepSound;
     [SerializeField] private AudioClip jumpSound;
     [SerializeField] private AudioClip dashSound;
+    [SerializeField] private int particleBurstCount = 5;
     [SerializeField] private float overlapWindow = 0.1f;
+    private ParticleSystem stepParticles;
 
     private static readonly Dictionary<AudioClip, float> lastPlayed = new();
 
@@ -24,6 +26,7 @@ public class footsteps : MonoBehaviour
     {
         source = GetComponent<AudioSource>();
         movement = GetComponent<PlayerMovement>();
+        stepParticles = GetComponentInChildren<ParticleSystem>();
     }
 
     private void OnEnable()
@@ -38,11 +41,10 @@ public class footsteps : MonoBehaviour
         movement.Dashed -= PlayDash;
     }
 
-    private void PlayJump() => PlayOnce(jumpSound);
-    private void PlayDash() => PlayOnce(dashSound);
-    public void Footstep() => PlayOnce(stepSound);
-
-    private void PlayOnce(AudioClip clip)
+    private void PlayJump() => PlayOnceCustomInput(jumpSound);
+    private void PlayDash() => PlayOnceCustomInput(dashSound);
+    public void Footstep() => PlayOnce();
+    public void PlayOnceCustomInput(AudioClip clip)
     {
         if (clip == null) return;
 
@@ -50,5 +52,22 @@ public class footsteps : MonoBehaviour
 
         lastPlayed[clip] = Time.time;
         source.PlayOneShot(clip);
+    }
+
+    public void PlayOnce()
+    {
+        if (stepSound == null) return;
+
+        if (lastPlayed.TryGetValue(stepSound, out float time) && Time.time - time < overlapWindow) return;
+
+        lastPlayed[stepSound] = Time.time;
+        source.PlayOneShot(stepSound);
+    }
+
+    public void SpawnParticles()
+    {
+        if (stepParticles == null) return;
+
+        stepParticles.Emit(particleBurstCount);
     }
 }

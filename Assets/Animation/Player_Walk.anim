@@ -29,7 +29,7 @@ AnimationClip:
     - time: 0.25
       value: {fileID: -1767606103, guid: 643a867084e144169acbbada7fb4e69e, type: 3}
     - time: 0.33333334
-      value: {fileID: -518514386, guid: 643a867084e144169acbbada7fb4e69e, type: 3}
+      value: {fileID: -1469303123, guid: 643a867084e144169acbbada7fb4e69e, type: 3}
     - time: 0.41666666
       value: {fileID: 1089422263, guid: 643a867084e144169acbbada7fb4e69e, type: 3}
     - time: 0.5
@@ -63,7 +63,7 @@ AnimationClip:
     - {fileID: 952042377, guid: 643a867084e144169acbbada7fb4e69e, type: 3}
     - {fileID: -1416602440, guid: 643a867084e144169acbbada7fb4e69e, type: 3}
     - {fileID: -1767606103, guid: 643a867084e144169acbbada7fb4e69e, type: 3}
-    - {fileID: -518514386, guid: 643a867084e144169acbbada7fb4e69e, type: 3}
+    - {fileID: -1469303123, guid: 643a867084e144169acbbada7fb4e69e, type: 3}
     - {fileID: 1089422263, guid: 643a867084e144169acbbada7fb4e69e, type: 3}
     - {fileID: 443453126, guid: 643a867084e144169acbbada7fb4e69e, type: 3}
     - {fileID: -116137918, guid: 643a867084e144169acbbada7fb4e69e, type: 3}
@@ -91,4 +91,32 @@ AnimationClip:
   m_EulerEditorCurves: []
   m_HasGenericRootTransform: 0
   m_HasMotionFloatCurves: 0
-  m_Events: []
+  m_Events:
+  - time: 0.083333336
+    functionName: PlayOnce
+    data: 
+    objectReferenceParameter: {fileID: 11500000, guid: e0dc1d0fade6b4c42a8e3d823fa8a4b0, type: 3}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
+  - time: 0.083333336
+    functionName: SpawnParticles
+    data: 
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
+  - time: 0.41666666
+    functionName: PlayOnce
+    data: 
+    objectReferenceParameter: {fileID: 11500000, guid: e0dc1d0fade6b4c42a8e3d823fa8a4b0, type: 3}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
+  - time: 0.41666666
+    functionName: SpawnParticles
+    data: 
+    objectReferenceParameter: {fileID: 0}
+    floatParameter: 0
+    intParameter: 0
+    messageOptions: 0
