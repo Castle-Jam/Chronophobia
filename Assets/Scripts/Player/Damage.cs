@@ -16,11 +16,14 @@ namespace Player
         [SerializeField] private float _automaticFadeEndAlpha;
         [SerializeField] private float _automaticFadeDuration;
         [SerializeField] private float _automaticFadeDelayBeforeFade;
+        [SerializeField] private AudioClip _deathSound;
 
         private Coroutine _fadeCoroutine;
+        private AudioSource source;
 
         void Awake()
         {
+            source = GetComponent<AudioSource>();
             if (_movement == null) _movement = GetComponent<PlayerMovement>();
             if (_mirroredMovement == null) _mirroredMovement = GetComponent<PlayerMovement>();
         }
@@ -35,6 +38,7 @@ namespace Player
         {
             _movement.ChangePlaystate(PlayerMovement.Playerstate.disabled);
             _mirroredMovement.ChangePlaystate(PlayerMovement.Playerstate.disabled);
+            source.PlayOneShot(_deathSound);
             if (_fadeCoroutine != null) StopCoroutine(_fadeCoroutine);
 
             _fadeCoroutine = StartCoroutine(HandleRestart());
