@@ -9,7 +9,7 @@ namespace SceneManagment
     {
         public void Play()
         {
-            SceneLoader.Load(SceneNames.Level01);
+            SceneLoader.Load("Intro");
         }
 
         public void Quit()

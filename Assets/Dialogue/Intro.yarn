@@ -1,21 +1,12 @@
 ﻿title: Start
 ---
-Don: 1Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt.
-Don: 2Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt?
--> Yes!
-    Don: Okay!
--> No!
-    Don: Oh man...
+"He who controls the past controls the future and he who controls the present controls the past." - George Orwell #line:0e53ff1
 
-Don: 3Lorem ipsum dolor sit amet, consetetur sadipscing elitr.
-Don: 4Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor.
-Don: 5Lorem ipsum dolor sit amet?
--> Always!
-    Don: Okay Okay!
--> Never!
-    Don: Interesting...
+Narrator: Duke JJ, a man with a strange mustache, is conflicted between his past and present. #line:0ba9145
 
-Don: 6Lorem ipsum dolor sit amet!
-Don: 7Lorem ipsum dolor sit amet, consetetur.
-Don: 8Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed...
+Present Duke JJ: I can’t let go of the past. #line:0676764
+
+Past Duke JJ: I am scared of the future. #line:0c2d050
+
+<<load_scene "Level01">>
 ===
