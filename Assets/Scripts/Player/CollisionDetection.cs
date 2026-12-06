@@ -73,13 +73,9 @@ namespace Player
                 }
             }
         }
-        
-
 
         private void HandleYCollisionsMirrored()
         {
-            if (!_playerMovement.mirrored) return;
-
             if (_playerMovement._movement.y == 0)
             {
                 _playerMovement.SetMirroredCeilingGrounded(false);
@@ -87,7 +83,7 @@ namespace Player
             }
 
             var collisionRect = _playerMovement._boxCollider.bounds;
-            collisionRect.center += new Vector3(0, _playerMovement._movement.y, 0);
+            collisionRect.center += new Vector3(_playerMovement._movement.x, _playerMovement._movement.y, 0);
             var collisions = Physics2D.OverlapBoxAll(
                 collisionRect.center,
                 collisionRect.size,
@@ -136,8 +132,6 @@ namespace Player
 
         private void HandleYCollisionsNormal()
         {
-            if (_playerMovement.mirrored) return;  
-            
             if (_playerMovement._movement.y == 0)
             {
                 _playerMovement.SetGrounded(false);
@@ -145,7 +139,7 @@ namespace Player
             }
 
             var collisionRect = _playerMovement._boxCollider.bounds;
-            collisionRect.center += new Vector3(0, _playerMovement._movement.y, 0);
+            collisionRect.center += new Vector3(_playerMovement._movement.x, _playerMovement._movement.y, 0);
             var collisions = Physics2D.OverlapBoxAll(
                 collisionRect.center,
                 collisionRect.size, _playerMovement._boxCollider.transform.eulerAngles.z, _playerMovement.collisionLayer
