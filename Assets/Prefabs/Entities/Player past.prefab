@@ -2367,12 +2367,12 @@ GameObject:
   - component: {fileID: 5754775209207033298}
   - component: {fileID: 1000542793658745284}
   - component: {fileID: 138931087817118724}
-  - component: {fileID: 90515361982085040}
   - component: {fileID: 1152930533725439750}
   - component: {fileID: 5493736706535741357}
   - component: {fileID: 7117834144944933656}
   - component: {fileID: 4821487970358018316}
   - component: {fileID: 6744629814998754229}
+  - component: {fileID: 8106946876802140418}
   m_Layer: 3
   m_Name: Player past
   m_TagString: Player
@@ -2493,27 +2493,6 @@ MonoBehaviour:
   afterimageLifetime: 0.5
   afterimageColor: {r: 1, g: 1, b: 1, a: 0.55}
   playerSpriteRenderer: {fileID: 1000542793658745284}
---- !u!114 &90515361982085040
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 508975764031583760}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 99d077bd412eb1e478776f01d841346c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Player.Damage
-  _border: {fileID: 0}
-  _fadeManager: {fileID: 0}
-  _movement: {fileID: 0}
-  _mirroredMovement: {fileID: 138931087817118724}
-  _automaticallyFadeInOnSceneLoad: 0
-  _automaticFadeStartAlpha: 0
-  _automaticFadeEndAlpha: 1
-  _automaticFadeDuration: 2
-  _automaticFadeDelayBeforeFade: 2
 --- !u!114 &1152930533725439750
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2633,3 +2612,15 @@ MonoBehaviour:
   dashSound: {fileID: 0}
   particleBurstCount: 5
   overlapWindow: 0.1
+--- !u!114 &8106946876802140418
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 508975764031583760}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cea079b9f586324bbcd0cb6882aba97, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player.PlayerCollect
