@@ -2617,35 +2617,7 @@ MonoBehaviour:
     m_ActionId: 9caa3d8a-6b2f-4e8e-8bad-6ede561bd9be
     m_ActionName: UI/TrackedDeviceOrientation
   - m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7358578267566316059}
-        m_TargetAssemblyTypeName: Player.Damage, Assembly-CSharp
-        m_MethodName: OnEscape
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-    m_ActionId: e23f7f02-752a-49bd-9b45-057ac300540d
-    m_ActionName: 'Player/ResetSceneByPlayer[/Keyboard/escape]'
-  - m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 7358578267566316059}
-        m_TargetAssemblyTypeName: Player.Damage, Assembly-CSharp
-        m_MethodName: OnEscape
-        m_Mode: 0
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
     m_ActionId: e23f7f02-752a-49bd-9b45-057ac300540d
     m_ActionName: 'Player/ResetSceneByPlayer[/Keyboard/escape]'
   m_NeverAutoSwitchControlSchemes: 1
@@ -2667,7 +2639,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   jump: {fileID: -2099379676528639254, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   dash: {fileID: -7471211009204490832, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
-  attack: {fileID: 1120369429361536294, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  attack: {fileID: 0}
   direction: {fileID: -1680190386980627800, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   collisionLayer:
     serializedVersion: 2
@@ -2828,7 +2800,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e0dc1d0fade6b4c42a8e3d823fa8a4b0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::footsteps
-  stepSound: {fileID: 8300000, guid: e39c49cfcc8885a459794a51699e57e2, type: 3}
+  stepSounds:
+  - {fileID: 8300000, guid: 8795e06b2312e28438c357d9ed3183d0, type: 3}
+  - {fileID: 8300000, guid: 5e8f91e1c631a714b812d2efd0779b64, type: 3}
+  - {fileID: 8300000, guid: 66c2e55bd0070d648ad5f1c586f2f944, type: 3}
+  - {fileID: 8300000, guid: 6df7ece41d177cf4f8c8804eb2b163d0, type: 3}
+  - {fileID: 8300000, guid: 23278c74f2cda554a86368272ac01b8e, type: 3}
+  - {fileID: 8300000, guid: b64599e36457f064284765a2c18e2152, type: 3}
   jumpSound: {fileID: 8300000, guid: 06bdf0ca5efaa6e459530b1ea98a49a9, type: 3}
   dashSound: {fileID: 8300000, guid: 3758430f6e1747c458f07463fcf8edf8, type: 3}
   particleBurstCount: 5

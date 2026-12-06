@@ -4,7 +4,7 @@ using System.Collections.Generic;
 
 public class footsteps : MonoBehaviour
 {
-    [SerializeField] private AudioClip stepSound;
+    [SerializeField] private AudioClip[] stepSounds;
     [SerializeField] private AudioClip jumpSound;
     [SerializeField] private AudioClip dashSound;
     [SerializeField] private int particleBurstCount = 5;
@@ -56,12 +56,16 @@ public class footsteps : MonoBehaviour
 
     public void PlayOnce()
     {
+        if (stepSounds == null || stepSounds.Length == 0) return;
+
+        AudioClip stepSound = stepSounds[Random.Range(0, stepSounds.Length)];
         if (stepSound == null) return;
 
         if (lastPlayed.TryGetValue(stepSound, out float time) && Time.time - time < overlapWindow) return;
 
         lastPlayed[stepSound] = Time.time;
         source.PlayOneShot(stepSound);
+        SpawnParticles();
     }
 
     public void SpawnParticles()
