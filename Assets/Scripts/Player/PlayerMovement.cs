@@ -184,6 +184,9 @@ namespace Player
                 afterimageLifetime,
                 playerSpriteRenderer.sortingOrder - 1
             );
+
+            SpriteRenderer ghostSr = ghostObj.GetComponent<SpriteRenderer>();
+            if (ghostSr != null) ghostSr.flipY = playerSpriteRenderer.flipY;
         }
 
         public Vector2 calculateDashDirection()
