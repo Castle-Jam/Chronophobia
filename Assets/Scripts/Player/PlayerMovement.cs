@@ -256,6 +256,7 @@ namespace Player
             _directionX = moveInput.x;
         }
 
+
         public void OnJump(InputAction.CallbackContext context)
         {
             if (!context.performed || _playerstate == Playerstate.disabled || _playerstate == Playerstate.dashing) return;

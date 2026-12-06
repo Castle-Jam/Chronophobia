@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using System.Collections;
+using UnityEngine.InputSystem;
 
 namespace Player
 {
@@ -27,12 +28,21 @@ namespace Player
         {
             if (!other.gameObject.CompareTag("Trap")) return;
 
+            DoRestart();
+        }
+
+        private void DoRestart()
+        {
             _movement.ChangePlaystate(PlayerMovement.Playerstate.disabled);
             _mirroredMovement.ChangePlaystate(PlayerMovement.Playerstate.disabled);
             if (_fadeCoroutine != null) StopCoroutine(_fadeCoroutine);
 
             _fadeCoroutine = StartCoroutine(HandleRestart());
-
+        }
+        
+        public void OnEscape(InputAction.CallbackContext context)
+        {
+            DoRestart();
         }
 
         private IEnumerator HandleRestart()
