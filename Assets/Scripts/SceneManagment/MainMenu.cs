@@ -20,5 +20,15 @@ namespace SceneManagment
             Application.Quit();
 #endif
         }
+
+        public void Credits()
+        {
+            SceneLoader.Load(SceneNames.Credits);
+        }
+
+        public void Menu()
+        {
+            SceneLoader.Load(SceneNames.MainMenu);
+        }
     }
 }

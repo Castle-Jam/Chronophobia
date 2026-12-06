@@ -7,6 +7,8 @@ namespace SceneManagment
         public const string MainMenu = "MainMenu";
         public const string Level01 = "Level01";
         public const string Level02 = "Level02";
+        public const string Level03 = "Level03";
         public const string EndScreen = "EndScreen";
+        public const string Credits = "Credits";
     }
 }
