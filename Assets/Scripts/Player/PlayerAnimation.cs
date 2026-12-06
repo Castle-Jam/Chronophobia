@@ -17,6 +17,12 @@ public class PlayerAnimation : MonoBehaviour
     {
         movement.WalkingChanged += OnWalkingChanged;
     }
+
+    private void OnWalkingChanged(bool obj)
+    {
+        
+    }
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
