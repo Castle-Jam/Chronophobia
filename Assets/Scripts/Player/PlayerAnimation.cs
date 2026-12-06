@@ -6,6 +6,7 @@ public class PlayerAnimation : MonoBehaviour
     [SerializeField] private bool spriteFacesRight = true;
 
     private Animator animator;
+
     private PlayerMovement movement;
     private SpriteRenderer sr;
     private float lastX;
