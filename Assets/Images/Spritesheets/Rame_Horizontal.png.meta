@@ -1,0 +1,2680 @@
+fileFormatVersion: 2
+guid: a3aa050710dac524c8ae936db38f1f94
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1276812988614847017
+    second: Rame_Horizontal_0
+  - first:
+      213: -8843900002652575730
+    second: Rame_Horizontal_1
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 180
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Rame_Horizontal_0
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 3960
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a2ef6f5a628b110800000000000000
+      internalID: 1276812988614847017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3780
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0821d8fdc7244580800000000000000
+      internalID: -8843900002652575730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_2
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 3780
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca4fef51a533506449fb0fdae972de97
+      internalID: 2112566380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_3
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 3780
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74812cb37a6f4a442ae3968573504f18
+      internalID: 1173452129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_4
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 3780
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 487edc3048725bc43ab3d9854bd253fb
+      internalID: -998422141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_5
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 3780
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77b07ae88665ffa4da25ab4b2067a621
+      internalID: 188636320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_6
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 3780
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 42db7f284c1ad104ba25601c56d2ce11
+      internalID: -1639566118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_7
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 3780
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11695c5391adbf34ba8c7d2fa9ec9b75
+      internalID: -538818999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_8
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 3780
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57fc6e0b76c33d349abd01545043a71d
+      internalID: -1924697906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_9
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 3780
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af0dd2d1b5eae1a4aa26868692717984
+      internalID: -304415654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_10
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 3780
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c7850f4541519c4d9d240b7b42bc5b7
+      internalID: 2008758274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_11
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 3780
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7c65f20b125013438b45c1e9840fef3
+      internalID: -1052276543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_12
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 3780
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09fe0fadf94d3674caf50539163b7881
+      internalID: -791708670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_13
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 3780
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4581b48efb8e17d4fbd769a680175469
+      internalID: -1477181048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_14
+      rect:
+        serializedVersion: 2
+        x: 2340
+        y: 3780
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76f9056569c173a46b1951f754cd5ef9
+      internalID: -324035914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_15
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 3780
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4d77ec03077bc043bdfaaf32d4409c3
+      internalID: -975417659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_16
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 3780
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c67a4bd291fd4047aa730529f1960d9
+      internalID: 109741781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_17
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 3780
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21bbbdef414733d42a4e96323080799f
+      internalID: -594567049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_18
+      rect:
+        serializedVersion: 2
+        x: 3060
+        y: 3780
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cbcb09cf4ac2a447a80f5776a5114ce
+      internalID: 466636228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_19
+      rect:
+        serializedVersion: 2
+        x: 3240
+        y: 3780
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7caf4e84b939cd47a00caa5820dc4e3
+      internalID: 1750272676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_20
+      rect:
+        serializedVersion: 2
+        x: 3420
+        y: 3780
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ce6a6b4772e9b44bbb2f8902f4b314e
+      internalID: -482056520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_21
+      rect:
+        serializedVersion: 2
+        x: 3600
+        y: 3780
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94a245b30e6939649848a1e73bcb60b0
+      internalID: 1300147531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_22
+      rect:
+        serializedVersion: 2
+        x: 3780
+        y: 3780
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8edfa4dffe671c4aabda15e8bd2592c
+      internalID: 978810283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3600
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 261fc5e5e29d1d3458f5d14e73ec65a7
+      internalID: 1546122490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_24
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 3600
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7b084de359d9dd4e921b0cf063dfd1a
+      internalID: 537557687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_25
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 3600
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6f7c2a4208c6c6428c5fab691848524
+      internalID: -596123933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_26
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 3600
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88ad9ec8610843b47b597b3dcbe63089
+      internalID: 635669281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_27
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 3600
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ce7d5f0e33f4334eb1af9004380ca78
+      internalID: -1668325310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_28
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 3600
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a48c1555f9020364e81351bb531092a0
+      internalID: -306170882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_29
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 3600
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeed1cdf814827f4d9bd43a45c9669e9
+      internalID: 342631530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_30
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 3600
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6e7d0be1ebf8894dae563c333a1f4bf
+      internalID: -1690915279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_31
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 3600
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d7a1e8382a52e147a8f5490ed7e1071
+      internalID: -1369145094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_32
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 3600
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e5f45370146c904d8a7fa1c0e75484a
+      internalID: -1250536412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_33
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 3600
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca58dda9d14d7e54fb37d9aafea2cf6a
+      internalID: 1595581445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_34
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 3600
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 367de82932ec39c48b70413b7091527c
+      internalID: 822710779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_35
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 3600
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff2b6ee5738bc4442874d18eb0278bff
+      internalID: -1962763147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_36
+      rect:
+        serializedVersion: 2
+        x: 2340
+        y: 3600
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f3c524457322c142adc45f065a621ab
+      internalID: 1923160209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_37
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 3600
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e8c7bb8e95b157478c08048dfcf5282
+      internalID: 649434323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_38
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 3600
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99c42388499da044d97e568aa852a36c
+      internalID: 111458314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_39
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 3600
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de1f8212badba774b83c5fa0553b6993
+      internalID: -1733933400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_40
+      rect:
+        serializedVersion: 2
+        x: 3060
+        y: 3600
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 035ee1c8c017f9f46a7dbc372bb78536
+      internalID: 1148620880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_41
+      rect:
+        serializedVersion: 2
+        x: 3240
+        y: 3600
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ce6b40f37e7bf54f92df25680966d29
+      internalID: 1247470307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_42
+      rect:
+        serializedVersion: 2
+        x: 3420
+        y: 3600
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bac814c11682a545959c91c9ab16f2c
+      internalID: -1718474314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_43
+      rect:
+        serializedVersion: 2
+        x: 3600
+        y: 3600
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22a14023d82ef2b4080eb858113ac3a4
+      internalID: -901378850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_44
+      rect:
+        serializedVersion: 2
+        x: 3780
+        y: 3600
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 575f5aa934fbad04fa2e64d07c65d103
+      internalID: -2106245210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_45
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcbe038e1ed78ed4c8fa93f0e5ed8272
+      internalID: -1580304308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_46
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8d8a72885e3bc74e84ed43376806edf
+      internalID: 1501685973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_47
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c1a1b93ab415d54bb74ead0c56ac426
+      internalID: -1090568127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_48
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27d729047b9304640a3cdbffb19ce158
+      internalID: 205475006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_49
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f7b900ee00f6ee4a969ab29a9daa04e
+      internalID: -1071705649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_50
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4f82630940f74b48a8f36ec4ea04680
+      internalID: -1863245055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_51
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abe932cc04a5ffd4f9e874eeb0cbd5aa
+      internalID: 1702983578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_52
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0712ddc93c6366f43b1b7e3f450f8fe5
+      internalID: -1616608064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_53
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ed7f65b3fec06f40a4c6390eeefcd8f
+      internalID: 1565449477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_54
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8093c7fdb6772649806cee5312fad0e
+      internalID: -1500908364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_55
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c62aa51069ad82247bd2780b4b32e531
+      internalID: -1745071003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_56
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6a59ce0da9a95047b51b8dcd9a30204
+      internalID: -1657601126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_57
+      rect:
+        serializedVersion: 2
+        x: 2340
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4d90b3cd525a7c4987178d46f28a15c
+      internalID: -245823836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_58
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4975b43714a9c44d9339b11c619c952
+      internalID: 1234312275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_59
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0737a16d75abf645b7a4e2534eb84f8
+      internalID: -641060688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_60
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7dfb89abe9c3e74ab3d5fbeee091f4b
+      internalID: -701520482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_61
+      rect:
+        serializedVersion: 2
+        x: 3060
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a89a0a19a7127e4fad320938d973b9f
+      internalID: -1071801178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_62
+      rect:
+        serializedVersion: 2
+        x: 3240
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0ef26b55962a0549aca50f15fd808d7
+      internalID: 1228180569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_63
+      rect:
+        serializedVersion: 2
+        x: 3420
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0da61c2fb6c06514591347166fbaba8d
+      internalID: -115361708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_64
+      rect:
+        serializedVersion: 2
+        x: 3600
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 792dd9d0c8ac6e945ab179bfcfdb4596
+      internalID: 1528001850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_65
+      rect:
+        serializedVersion: 2
+        x: 3780
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7942b88db2dc5b41be5f76761a151e0
+      internalID: 1678371904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4552bb3c5d1a77648977035f2ba7cb03
+      internalID: 171290291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_67
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5431e152b8953894f91b1240505ebbf9
+      internalID: 1259922044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_68
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7435c889d31a514d8495d309c194c03
+      internalID: 1837960741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_69
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c97e778af31f8e9418e70fc95ac4ac7a
+      internalID: 312265883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_70
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4088449dbb661449bf193344f21998d
+      internalID: -850107859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_71
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ec8e3b1a219d4a46bd3f9efc380cda1
+      internalID: 505548582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_72
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0754d44ae9b2994da2b8c2723685dc2
+      internalID: 2036055685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_73
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc342650107424348a3c965018247d1f
+      internalID: 1898409159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_74
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fddbe00cac2f5a499eda516a2aee8d5
+      internalID: 1792425819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_75
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3c011dc3f677a04c823b11a0e6f26ab
+      internalID: -447798893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_76
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f45e3581c1a80e34a98157f93a2868a0
+      internalID: 1649073750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_77
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1374f5fd20338ef4ea6428a921d21e82
+      internalID: 1174439339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_78
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec6ce096b5d2efd41aa3f35c1ea17bd9
+      internalID: 875146921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_79
+      rect:
+        serializedVersion: 2
+        x: 2340
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbe84cee2d497ee48ae5f183054d9aa3
+      internalID: 781626054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_80
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df2ed705d089be24698db8bd8bc910e8
+      internalID: 986053906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_81
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9d9748f4b192e24aa21d52cac644524
+      internalID: 722858711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_82
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad056e234cb5f7840937a70accb081e3
+      internalID: 510776378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_83
+      rect:
+        serializedVersion: 2
+        x: 3060
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2d91eeeda0858d4baa3d6bc3cfad8b8
+      internalID: -1701852944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_84
+      rect:
+        serializedVersion: 2
+        x: 3240
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7d5751e42e05554ab44cf2d839f87f3
+      internalID: 1191200344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_85
+      rect:
+        serializedVersion: 2
+        x: 3420
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bf676a772014f245b8dd396879f6092
+      internalID: -496878377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_86
+      rect:
+        serializedVersion: 2
+        x: 3600
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b90aea35d7ffc114fb84c74adc849c95
+      internalID: -1701916148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_87
+      rect:
+        serializedVersion: 2
+        x: 3780
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 261df35f6ffbaab4bb6787212312fb01
+      internalID: 1890453065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_88
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb82c118f68affc45916c8491d60e23d
+      internalID: 702993844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_89
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 044b7a0217957d244b2142765ccea8ff
+      internalID: 464418032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_90
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ac70ad74a3835e4bb5f412ba9450ba1
+      internalID: -80639918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_91
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fe0b5de24376694186cd9044ba44d82
+      internalID: -1026086074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_92
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b52390f94e8dd9498e72c54887d86bd
+      internalID: 1769513099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_93
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56768576c86d69b42a452698b8f48b26
+      internalID: -313672604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_94
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eba17a1497ec5a243907d1b9e2d038b6
+      internalID: -1340828818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_95
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edd7ea0822d463c48a4d40c07d0b9739
+      internalID: 2041743963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_96
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70250c8d1aa37fa4eb8437569b51167a
+      internalID: -240890459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_97
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da8011585fc19d94ab3aba1f9abe0e83
+      internalID: -1740599273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_98
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56a013052ebb59d4cbe86c027706d20d
+      internalID: 1236597608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_99
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20649e2c069efc24480b3e8ee7111497
+      internalID: 1255516736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_100
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8abac42761ab7e47bb5bdee8db36561
+      internalID: -1334837306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_101
+      rect:
+        serializedVersion: 2
+        x: 2340
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a355eb95ef1d03488c64dc7b05d7850
+      internalID: 1779630763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_102
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08276eca06c76454e8e9e9216d083294
+      internalID: 402171584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_103
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73a902315f2cdc0419143ca399a9d363
+      internalID: -1176553006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_104
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 937194a79d3ac2f4c8e77eb30be0b2f3
+      internalID: 1865193392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_105
+      rect:
+        serializedVersion: 2
+        x: 3060
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12b3930ba1986e54da754a6e60c9add0
+      internalID: 126818216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_106
+      rect:
+        serializedVersion: 2
+        x: 3240
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65309c897c713a643b5b262f4b537ed6
+      internalID: -1294059574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_107
+      rect:
+        serializedVersion: 2
+        x: 3420
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 403a672e6b3dd0c45bc2fc7e6d0c57fc
+      internalID: 1627328309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_108
+      rect:
+        serializedVersion: 2
+        x: 3600
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7740815eb3c24d74f8167daef95678d3
+      internalID: -164289428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_109
+      rect:
+        serializedVersion: 2
+        x: 3780
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81eeb88e88ac1744fbbb6bbbf9ab097f
+      internalID: -1645690340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rame_Horizontal_110
+      rect:
+        serializedVersion: 2
+        x: 1980
+        y: 2880
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e5e41e768935b9409599a5ea9d5d9c6
+      internalID: -933574673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 858d4afcac4994e4089fd937b44a2c05
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":180.0,"y":180.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Rame_Horizontal_0: 1276812988614847017
+      Rame_Horizontal_1: -8843900002652575730
+      Rame_Horizontal_10: 2008758274
+      Rame_Horizontal_100: -1334837306
+      Rame_Horizontal_101: 1779630763
+      Rame_Horizontal_102: 402171584
+      Rame_Horizontal_103: -1176553006
+      Rame_Horizontal_104: 1865193392
+      Rame_Horizontal_105: 126818216
+      Rame_Horizontal_106: -1294059574
+      Rame_Horizontal_107: 1627328309
+      Rame_Horizontal_108: -164289428
+      Rame_Horizontal_109: -1645690340
+      Rame_Horizontal_11: -1052276543
+      Rame_Horizontal_110: -933574673
+      Rame_Horizontal_12: -791708670
+      Rame_Horizontal_13: -1477181048
+      Rame_Horizontal_14: -324035914
+      Rame_Horizontal_15: -975417659
+      Rame_Horizontal_16: 109741781
+      Rame_Horizontal_17: -594567049
+      Rame_Horizontal_18: 466636228
+      Rame_Horizontal_19: 1750272676
+      Rame_Horizontal_2: 2112566380
+      Rame_Horizontal_20: -482056520
+      Rame_Horizontal_21: 1300147531
+      Rame_Horizontal_22: 978810283
+      Rame_Horizontal_23: 1546122490
+      Rame_Horizontal_24: 537557687
+      Rame_Horizontal_25: -596123933
+      Rame_Horizontal_26: 635669281
+      Rame_Horizontal_27: -1668325310
+      Rame_Horizontal_28: -306170882
+      Rame_Horizontal_29: 342631530
+      Rame_Horizontal_3: 1173452129
+      Rame_Horizontal_30: -1690915279
+      Rame_Horizontal_31: -1369145094
+      Rame_Horizontal_32: -1250536412
+      Rame_Horizontal_33: 1595581445
+      Rame_Horizontal_34: 822710779
+      Rame_Horizontal_35: -1962763147
+      Rame_Horizontal_36: 1923160209
+      Rame_Horizontal_37: 649434323
+      Rame_Horizontal_38: 111458314
+      Rame_Horizontal_39: -1733933400
+      Rame_Horizontal_4: -998422141
+      Rame_Horizontal_40: 1148620880
+      Rame_Horizontal_41: 1247470307
+      Rame_Horizontal_42: -1718474314
+      Rame_Horizontal_43: -901378850
+      Rame_Horizontal_44: -2106245210
+      Rame_Horizontal_45: -1580304308
+      Rame_Horizontal_46: 1501685973
+      Rame_Horizontal_47: -1090568127
+      Rame_Horizontal_48: 205475006
+      Rame_Horizontal_49: -1071705649
+      Rame_Horizontal_5: 188636320
+      Rame_Horizontal_50: -1863245055
+      Rame_Horizontal_51: 1702983578
+      Rame_Horizontal_52: -1616608064
+      Rame_Horizontal_53: 1565449477
+      Rame_Horizontal_54: -1500908364
+      Rame_Horizontal_55: -1745071003
+      Rame_Horizontal_56: -1657601126
+      Rame_Horizontal_57: -245823836
+      Rame_Horizontal_58: 1234312275
+      Rame_Horizontal_59: -641060688
+      Rame_Horizontal_6: -1639566118
+      Rame_Horizontal_60: -701520482
+      Rame_Horizontal_61: -1071801178
+      Rame_Horizontal_62: 1228180569
+      Rame_Horizontal_63: -115361708
+      Rame_Horizontal_64: 1528001850
+      Rame_Horizontal_65: 1678371904
+      Rame_Horizontal_66: 171290291
+      Rame_Horizontal_67: 1259922044
+      Rame_Horizontal_68: 1837960741
+      Rame_Horizontal_69: 312265883
+      Rame_Horizontal_7: -538818999
+      Rame_Horizontal_70: -850107859
+      Rame_Horizontal_71: 505548582
+      Rame_Horizontal_72: 2036055685
+      Rame_Horizontal_73: 1898409159
+      Rame_Horizontal_74: 1792425819
+      Rame_Horizontal_75: -447798893
+      Rame_Horizontal_76: 1649073750
+      Rame_Horizontal_77: 1174439339
+      Rame_Horizontal_78: 875146921
+      Rame_Horizontal_79: 781626054
+      Rame_Horizontal_8: -1924697906
+      Rame_Horizontal_80: 986053906
+      Rame_Horizontal_81: 722858711
+      Rame_Horizontal_82: 510776378
+      Rame_Horizontal_83: -1701852944
+      Rame_Horizontal_84: 1191200344
+      Rame_Horizontal_85: -496878377
+      Rame_Horizontal_86: -1701916148
+      Rame_Horizontal_87: 1890453065
+      Rame_Horizontal_88: 702993844
+      Rame_Horizontal_89: 464418032
+      Rame_Horizontal_9: -304415654
+      Rame_Horizontal_90: -80639918
+      Rame_Horizontal_91: -1026086074
+      Rame_Horizontal_92: 1769513099
+      Rame_Horizontal_93: -313672604
+      Rame_Horizontal_94: -1340828818
+      Rame_Horizontal_95: 2041743963
+      Rame_Horizontal_96: -240890459
+      Rame_Horizontal_97: -1740599273
+      Rame_Horizontal_98: 1236597608
+      Rame_Horizontal_99: 1255516736
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1976 @@
+fileFormatVersion: 2
+guid: 40b5b44bc13e50d4abe66788b86b4edc
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8837844841432054871
+    second: Platforms, Buttons, Chandelier, Glass_0
+  - first:
+      213: -6029793951778151190
+    second: Platforms, Buttons, Chandelier, Glass_1
+  - first:
+      213: 5641715371210512033
+    second: Platforms, Buttons, Chandelier, Glass_2
+  - first:
+      213: -3160065142370619833
+    second: Platforms, Buttons, Chandelier, Glass_3
+  - first:
+      213: 4345765371544330480
+    second: Platforms, Buttons, Chandelier, Glass_4
+  - first:
+      213: -2053171305461907447
+    second: Platforms, Buttons, Chandelier, Glass_5
+  - first:
+      213: -5176779604382788898
+    second: Platforms, Buttons, Chandelier, Glass_6
+  - first:
+      213: -2344797053006356715
+    second: Platforms, Buttons, Chandelier, Glass_7
+  - first:
+      213: -420934935428040572
+    second: Platforms, Buttons, Chandelier, Glass_8
+  - first:
+      213: -5249416142625842852
+    second: Platforms, Buttons, Chandelier, Glass_9
+  - first:
+      213: 2613673249155856548
+    second: Platforms, Buttons, Chandelier, Glass_10
+  - first:
+      213: 8693246105872530362
+    second: Platforms, Buttons, Chandelier, Glass_11
+  - first:
+      213: -9183037311445920580
+    second: Platforms, Buttons, Chandelier, Glass_12
+  - first:
+      213: 4094436822494636278
+    second: Platforms, Buttons, Chandelier, Glass_13
+  - first:
+      213: -4549249446451718053
+    second: Platforms, Buttons, Chandelier, Glass_14
+  - first:
+      213: 4572035902692507209
+    second: Platforms, Buttons, Chandelier, Glass_15
+  - first:
+      213: -6017238620579351302
+    second: Platforms, Buttons, Chandelier, Glass_16
+  - first:
+      213: 3076188959164379593
+    second: Platforms, Buttons, Chandelier, Glass_17
+  - first:
+      213: -6277065751728190821
+    second: Platforms, Buttons, Chandelier, Glass_18
+  - first:
+      213: -6082409059866264381
+    second: Platforms, Buttons, Chandelier, Glass_19
+  - first:
+      213: 1919069568057488935
+    second: Platforms, Buttons, Chandelier, Glass_20
+  - first:
+      213: -7786230864903360797
+    second: Platforms, Buttons, Chandelier, Glass_21
+  - first:
+      213: 7380779331047846306
+    second: Platforms, Buttons, Chandelier, Glass_22
+  - first:
+      213: 2240762130817120933
+    second: Platforms, Buttons, Chandelier, Glass_23
+  - first:
+      213: -3761834888625725216
+    second: Platforms, Buttons, Chandelier, Glass_24
+  - first:
+      213: -8588640557063945851
+    second: Platforms, Buttons, Chandelier, Glass_25
+  - first:
+      213: -5374698866578912320
+    second: Platforms, Buttons, Chandelier, Glass_26
+  - first:
+      213: -4121425451892599822
+    second: Platforms, Buttons, Chandelier, Glass_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 180
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_0
+      rect:
+        serializedVersion: 2
+        x: 2340
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75c7391fe0556aa70800000000000000
+      internalID: 8837844841432054871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_1
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae4e67b195ed15ca0800000000000000
+      internalID: -6029793951778151190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_2
+      rect:
+        serializedVersion: 2
+        x: 2340
+        y: 2880
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a61dd03d366b4e40800000000000000
+      internalID: 5641715371210512033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_3
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 2880
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74ea7e9ee713524d0800000000000000
+      internalID: -3160065142370619833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_4
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 2700
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0e710a4924f4c30800000000000000
+      internalID: 4345765371544330480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_5
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 2700
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9000bea639ba183e0800000000000000
+      internalID: -2053171305461907447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_6
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 2700
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed2d648a0626828b0800000000000000
+      internalID: -5176779604382788898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_7
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 2700
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51f5c29e08b957fd0800000000000000
+      internalID: -2344797053006356715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_8
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 2700
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 488724c08e9882af0800000000000000
+      internalID: -420934935428040572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_9
+      rect:
+        serializedVersion: 2
+        x: 2340
+        y: 2700
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c59d594b4d35627b0800000000000000
+      internalID: -5249416142625842852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_10
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 2700
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a830e6e8f1a54420800000000000000
+      internalID: 2613673249155856548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_11
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 2520
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb7495464d94a870800000000000000
+      internalID: 8693246105872530362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_12
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 2520
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb49b14183c4f8080800000000000000
+      internalID: -9183037311445920580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_13
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 2520
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f86218c89c52d830800000000000000
+      internalID: 4094436822494636278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_14
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 2520
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b585a9d3bb1ddd0c0800000000000000
+      internalID: -4549249446451718053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_15
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 2520
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94eb1580e62237f30800000000000000
+      internalID: 4572035902692507209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_16
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 2520
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af43b93fa597e7ca0800000000000000
+      internalID: -6017238620579351302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_17
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 2520
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1b8fc5f81d0ba20800000000000000
+      internalID: 3076188959164379593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_18
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 2520
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a8874c4f163e8a0800000000000000
+      internalID: -6277065751728190821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_19
+      rect:
+        serializedVersion: 2
+        x: 2340
+        y: 2520
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ccbd00af21f69ba0800000000000000
+      internalID: -6082409059866264381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_20
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 2520
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 726345fba97e1aa10800000000000000
+      internalID: 1919069568057488935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_21
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 2340
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eea0461840c1f390800000000000000
+      internalID: -7786230864903360797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_22
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 2340
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1f6a052bbcd6660800000000000000
+      internalID: 7380779331047846306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_23
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 2340
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa70813949c81f10800000000000000
+      internalID: 2240762130817120933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_24
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 2340
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0eacf89174bcbc0800000000000000
+      internalID: -3761834888625725216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_25
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 2340
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 581c0bcfae40fc880800000000000000
+      internalID: -8588640557063945851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_26
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 2340
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb8ed27bdb3965b0800000000000000
+      internalID: -5374698866578912320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_27
+      rect:
+        serializedVersion: 2
+        x: 2340
+        y: 2340
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f310b34361cdc6c0800000000000000
+      internalID: -4121425451892599822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_28
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 2340
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7380e8008e633b7428b25812c5733b8c
+      internalID: -1250182051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_29
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 2160
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 375e3cc28a558b54fae9c7d7079ad764
+      internalID: -552773284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_30
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 2160
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92252217c773634448d82831f4e756b2
+      internalID: -1171980206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_31
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 2160
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2db8a6d74cd86bf40b3f4b2e2ef4aed1
+      internalID: -577591028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_32
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 2160
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 076620a7b4d444e46ac15986359be592
+      internalID: -1510532842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_33
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 2160
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4f66998538ecdd4bae9b0f217b136e9
+      internalID: 1942225834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_34
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 2160
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dda06f76ddc67ae41b56637383704d87
+      internalID: -1645144359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_35
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 2160
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b4dd45310b9ed741974ad95c04d26bc
+      internalID: 967852470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_36
+      rect:
+        serializedVersion: 2
+        x: 2160
+        y: 2160
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bda9e503862ba7844b83c3125f1b0b00
+      internalID: 85074886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_37
+      rect:
+        serializedVersion: 2
+        x: 2340
+        y: 2160
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ced763b8deb25540bc7c57a971d4067
+      internalID: 1035194514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_38
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 2160
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b9758cbcc785994da946de89934452f
+      internalID: -1487079518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_39
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1980
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7adca44036d10d242bdd69b46d472f8c
+      internalID: 1027426132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_40
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1980
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3880140d49fac94abec7f6964ae482a
+      internalID: 1147712490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_41
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1980
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d78af8e384a0c9845a8cf05948f5f02f
+      internalID: 970039964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_42
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1980
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 493cbd380cef09845bcef9784f0c64da
+      internalID: 1824423609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_43
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1980
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b0872328a36c9d4791327a7fc8be5e9
+      internalID: 1659871263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_44
+      rect:
+        serializedVersion: 2
+        x: 2340
+        y: 1980
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d0846b8480537e47b2259787513d75b
+      internalID: -566551817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_45
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1800
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3c8852b415c6324cb4cc9d8f2194e18
+      internalID: 1872296645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_46
+      rect:
+        serializedVersion: 2
+        x: 2340
+        y: 1800
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 078e875e16e89e0439b6bdf4b620c0a9
+      internalID: 14984797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_47
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1800
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e25640b72ed693d43a41f0b328487fef
+      internalID: -422434343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_48
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 1800
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f8749d69deca3c40b6c3e0427992ae2
+      internalID: -610601623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_49
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 1800
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 443a81544a65b3f41ae09e4746fb6195
+      internalID: 525930137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_50
+      rect:
+        serializedVersion: 2
+        x: 3060
+        y: 1800
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8142dc64d47cd4b4cb3ae7775a1e3374
+      internalID: 1012249676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_51
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1620
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8276007055e271641a33432e392b0855
+      internalID: 809804075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_52
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1620
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd26153ca6ca9eb4d974877d5afe3abd
+      internalID: 811890621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_53
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1620
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09976d8e91c5e494faff41f48fa29e28
+      internalID: -449993174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_54
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1620
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af8856c226f966b4897d0f52048cc245
+      internalID: 417693992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_55
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1620
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9dfa62ed3022bb4ebc48c20b002f8bc
+      internalID: -861685262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_56
+      rect:
+        serializedVersion: 2
+        x: 2340
+        y: 1620
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f150f7537c1395a4484f55f994cca6e0
+      internalID: 1776870153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_57
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1620
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c1f07ce8c8c36546afad51f6a04cf33
+      internalID: -2057659141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_58
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 1620
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be8e89271ab22654aa205bd128985d15
+      internalID: 1041493166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_59
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 1620
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22959d1cf0e7fd343adcfaf29acb99da
+      internalID: -335299261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_60
+      rect:
+        serializedVersion: 2
+        x: 3060
+        y: 1620
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e0a0fe6055913343a25672400da82f6
+      internalID: 170624370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_61
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1440
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 524d312b424561046bf0d3bf94cde800
+      internalID: 1598161538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_62
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1440
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae59a91ed652cb443acde74918f2c94b
+      internalID: 1918347361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_63
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1440
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48c2f7e9daca65f4d9556de9599a57d9
+      internalID: 785826541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_64
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1440
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29a2f17058b0a0e4c955776a6e319145
+      internalID: -488713643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_65
+      rect:
+        serializedVersion: 2
+        x: 2340
+        y: 1440
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89f6aaf0118f63147bed1d7cc995a75a
+      internalID: -1431513946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_66
+      rect:
+        serializedVersion: 2
+        x: 2520
+        y: 1440
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9bc9c5a5e6f77b4c8152c9f6455cc1a
+      internalID: 1625129929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_67
+      rect:
+        serializedVersion: 2
+        x: 2700
+        y: 1440
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 809e5492047cc8f44b29210147fee51a
+      internalID: -719018248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_68
+      rect:
+        serializedVersion: 2
+        x: 2880
+        y: 1440
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b6a3135fd849ce4ab30c1c6b68ce43d
+      internalID: 667845486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_69
+      rect:
+        serializedVersion: 2
+        x: 3060
+        y: 1440
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f34edae847237e1409d7598cfa4e70dd
+      internalID: 2032467872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_70
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 900
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 112208cfb14269f4f949407a607a36e3
+      internalID: -682810021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_71
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 720
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cff5ff817fa7ee24db3828648de62806
+      internalID: -922175742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_72
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 720
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 591b78d991f516145a3ad050ae222d7d
+      internalID: 132409091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_73
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 720
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: afcc20412e8aa10439d2c34d47f67438
+      internalID: 293634643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_74
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 720
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c69b0819732c0c74bbf7df81ed2443ab
+      internalID: 1546340794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_75
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 720
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7107a35484111b44f971727da89b6318
+      internalID: -1740960462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platforms, Buttons, Chandelier, Glass_76
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 720
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49bafdf298332b54ab20e65ca84ebe1b
+      internalID: 1748199549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 60f16fd586ee1f54d82c0bd87f5bb147
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":180.0,"y":180.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Platforms, Buttons, Chandelier, Glass_0: 8837844841432054871
+      Platforms, Buttons, Chandelier, Glass_1: -6029793951778151190
+      Platforms, Buttons, Chandelier, Glass_10: 2613673249155856548
+      Platforms, Buttons, Chandelier, Glass_11: 8693246105872530362
+      Platforms, Buttons, Chandelier, Glass_12: -9183037311445920580
+      Platforms, Buttons, Chandelier, Glass_13: 4094436822494636278
+      Platforms, Buttons, Chandelier, Glass_14: -4549249446451718053
+      Platforms, Buttons, Chandelier, Glass_15: 4572035902692507209
+      Platforms, Buttons, Chandelier, Glass_16: -6017238620579351302
+      Platforms, Buttons, Chandelier, Glass_17: 3076188959164379593
+      Platforms, Buttons, Chandelier, Glass_18: -6277065751728190821
+      Platforms, Buttons, Chandelier, Glass_19: -6082409059866264381
+      Platforms, Buttons, Chandelier, Glass_2: 5641715371210512033
+      Platforms, Buttons, Chandelier, Glass_20: 1919069568057488935
+      Platforms, Buttons, Chandelier, Glass_21: -7786230864903360797
+      Platforms, Buttons, Chandelier, Glass_22: 7380779331047846306
+      Platforms, Buttons, Chandelier, Glass_23: 2240762130817120933
+      Platforms, Buttons, Chandelier, Glass_24: -3761834888625725216
+      Platforms, Buttons, Chandelier, Glass_25: -8588640557063945851
+      Platforms, Buttons, Chandelier, Glass_26: -5374698866578912320
+      Platforms, Buttons, Chandelier, Glass_27: -4121425451892599822
+      Platforms, Buttons, Chandelier, Glass_28: -1250182051
+      Platforms, Buttons, Chandelier, Glass_29: -552773284
+      Platforms, Buttons, Chandelier, Glass_3: -3160065142370619833
+      Platforms, Buttons, Chandelier, Glass_30: -1171980206
+      Platforms, Buttons, Chandelier, Glass_31: -577591028
+      Platforms, Buttons, Chandelier, Glass_32: -1510532842
+      Platforms, Buttons, Chandelier, Glass_33: 1942225834
+      Platforms, Buttons, Chandelier, Glass_34: -1645144359
+      Platforms, Buttons, Chandelier, Glass_35: 967852470
+      Platforms, Buttons, Chandelier, Glass_36: 85074886
+      Platforms, Buttons, Chandelier, Glass_37: 1035194514
+      Platforms, Buttons, Chandelier, Glass_38: -1487079518
+      Platforms, Buttons, Chandelier, Glass_39: 1027426132
+      Platforms, Buttons, Chandelier, Glass_4: 4345765371544330480
+      Platforms, Buttons, Chandelier, Glass_40: 1147712490
+      Platforms, Buttons, Chandelier, Glass_41: 970039964
+      Platforms, Buttons, Chandelier, Glass_42: 1824423609
+      Platforms, Buttons, Chandelier, Glass_43: 1659871263
+      Platforms, Buttons, Chandelier, Glass_44: -566551817
+      Platforms, Buttons, Chandelier, Glass_45: 1872296645
+      Platforms, Buttons, Chandelier, Glass_46: 14984797
+      Platforms, Buttons, Chandelier, Glass_47: -422434343
+      Platforms, Buttons, Chandelier, Glass_48: -610601623
+      Platforms, Buttons, Chandelier, Glass_49: 525930137
+      Platforms, Buttons, Chandelier, Glass_5: -2053171305461907447
+      Platforms, Buttons, Chandelier, Glass_50: 1012249676
+      Platforms, Buttons, Chandelier, Glass_51: 809804075
+      Platforms, Buttons, Chandelier, Glass_52: 811890621
+      Platforms, Buttons, Chandelier, Glass_53: -449993174
+      Platforms, Buttons, Chandelier, Glass_54: 417693992
+      Platforms, Buttons, Chandelier, Glass_55: -861685262
+      Platforms, Buttons, Chandelier, Glass_56: 1776870153
+      Platforms, Buttons, Chandelier, Glass_57: -2057659141
+      Platforms, Buttons, Chandelier, Glass_58: 1041493166
+      Platforms, Buttons, Chandelier, Glass_59: -335299261
+      Platforms, Buttons, Chandelier, Glass_6: -5176779604382788898
+      Platforms, Buttons, Chandelier, Glass_60: 170624370
+      Platforms, Buttons, Chandelier, Glass_61: 1598161538
+      Platforms, Buttons, Chandelier, Glass_62: 1918347361
+      Platforms, Buttons, Chandelier, Glass_63: 785826541
+      Platforms, Buttons, Chandelier, Glass_64: -488713643
+      Platforms, Buttons, Chandelier, Glass_65: -1431513946
+      Platforms, Buttons, Chandelier, Glass_66: 1625129929
+      Platforms, Buttons, Chandelier, Glass_67: -719018248
+      Platforms, Buttons, Chandelier, Glass_68: 667845486
+      Platforms, Buttons, Chandelier, Glass_69: 2032467872
+      Platforms, Buttons, Chandelier, Glass_7: -2344797053006356715
+      Platforms, Buttons, Chandelier, Glass_70: -682810021
+      Platforms, Buttons, Chandelier, Glass_71: -922175742
+      Platforms, Buttons, Chandelier, Glass_72: 132409091
+      Platforms, Buttons, Chandelier, Glass_73: 293634643
+      Platforms, Buttons, Chandelier, Glass_74: 1546340794
+      Platforms, Buttons, Chandelier, Glass_75: -1740960462
+      Platforms, Buttons, Chandelier, Glass_76: 1748199549
+      Platforms, Buttons, Chandelier, Glass_8: -420934935428040572
+      Platforms, Buttons, Chandelier, Glass_9: -5249416142625842852
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

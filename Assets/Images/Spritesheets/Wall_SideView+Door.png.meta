@@ -1,0 +1,2719 @@
+fileFormatVersion: 2
+guid: 2d04bd5fb5c7b8a4fa8812623ad32fa4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 589603708414052787
+    second: Wall_SideView+Door_0
+  - first:
+      213: -2674409694485038095
+    second: Wall_SideView+Door_1
+  - first:
+      213: 3063962348663107053
+    second: Wall_SideView+Door_2
+  - first:
+      213: 6329233321697579221
+    second: Wall_SideView+Door_3
+  - first:
+      213: -6857954556109542173
+    second: Wall_SideView+Door_4
+  - first:
+      213: -321849009299732115
+    second: Wall_SideView+Door_5
+  - first:
+      213: 1254004431979798525
+    second: Wall_SideView+Door_6
+  - first:
+      213: -8258551484601310826
+    second: Wall_SideView+Door_7
+  - first:
+      213: -5653742948002197914
+    second: Wall_SideView+Door_8
+  - first:
+      213: -816110285629366321
+    second: Wall_SideView+Door_9
+  - first:
+      213: -7008309626325111147
+    second: Wall_SideView+Door_10
+  - first:
+      213: 225876400545581718
+    second: Wall_SideView+Door_11
+  - first:
+      213: -8379396599698429408
+    second: Wall_SideView+Door_12
+  - first:
+      213: 2764701242078744891
+    second: Wall_SideView+Door_13
+  - first:
+      213: 3760384772708149573
+    second: Wall_SideView+Door_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 180
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wall_SideView+Door_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b9c54ee271be2800800000000000000
+      internalID: 589603708414052787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_1
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fbbb507d8692ead0800000000000000
+      internalID: -2674409694485038095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_2
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded6c35c581658a20800000000000000
+      internalID: 3063962348663107053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_3
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d099502c24f5d750800000000000000
+      internalID: 6329233321697579221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_4
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eca15d8aa6a3d0a0800000000000000
+      internalID: -6857954556109542173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_5
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d69c0610800988bf0800000000000000
+      internalID: -321849009299732115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_6
+      rect:
+        serializedVersion: 2
+        x: 3420
+        y: 3420
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffdbea036e176110800000000000000
+      internalID: 1254004431979798525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_7
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69160113e2bb36d80800000000000000
+      internalID: -8258551484601310826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_8
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e85fc5ebed981b0800000000000000
+      internalID: -5653742948002197914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_9
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcfd487e4089ca4f0800000000000000
+      internalID: -816110285629366321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_10
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ee0f6c68b7dbe90800000000000000
+      internalID: -7008309626325111147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_11
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ac9a9b369722300800000000000000
+      internalID: 225876400545581718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_12
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02aebd2403766bb80800000000000000
+      internalID: -8379396599698429408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_13
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b315f24b1213e5620800000000000000
+      internalID: 2764701242078744891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_14
+      rect:
+        serializedVersion: 2
+        x: 3420
+        y: 3240
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549ae0407029f2430800000000000000
+      internalID: 3760384772708149573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 980ce670fb1db5144960a3623779f26e
+      internalID: 1496629421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_16
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2e37bb381d648348b846d644d782661
+      internalID: -631575018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_17
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d37e7f35eb6fb8c4789feb43e17b426b
+      internalID: 1363559378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_18
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a6063f73d9492044987cbea9e3d75f7
+      internalID: -871212124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_19
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 385554e77e72b4e4793c1f901e590a2d
+      internalID: 1712611338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_20
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd5fee534a991c34d98e5f8828b066cc
+      internalID: -853776746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_21
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2aca809ca295e445b99ace525c05ddd
+      internalID: -729213256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_22
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f69bf6f6a279f44c997f2181938e616
+      internalID: 559383267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_23
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43bcfb938fed16c40a77877113e7fe19
+      internalID: -708333395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_24
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ac744dab7c643e48a17f30401625ded
+      internalID: 352237038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_25
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68252a997e7e4b4459219669a0c1532d
+      internalID: 1967552266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_26
+      rect:
+        serializedVersion: 2
+        x: 3420
+        y: 3060
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b9687c7486ed6d4eb76960d20f69ff6
+      internalID: -692812310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2880
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a5d88f7f7b28574fb583e833813f87f
+      internalID: 248991628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_28
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 2880
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e46213d08c1a0d4f8a16ccf517b5d55
+      internalID: 594979472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_29
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 2880
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6735ebbf3cee3344d9ff57a713e13a10
+      internalID: -376691195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_30
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 2880
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75d646c60a991ab4287a01c5e60c9af3
+      internalID: -1141854585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_31
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 2880
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52b9d56b3615c7a4b8da2be904442e88
+      internalID: 275854749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_32
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 2880
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 661dec2cd240a7542b80eab595d9d019
+      internalID: -874361144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_33
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 2880
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83310dd271f816b418a8acf1e1044293
+      internalID: -1405852028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_34
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 2880
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14a0ceb396c234c4cbb6ae8ce6689357
+      internalID: 680890534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_35
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 2880
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5af1513191e7bac4984ee690f975187e
+      internalID: -1961032254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_36
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 2880
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 568e89cf9d7ff1247a0eb91ec15baedd
+      internalID: -1896845265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_37
+      rect:
+        serializedVersion: 2
+        x: 3420
+        y: 2880
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9a4a4ec3540ac24bb4388c5309bd969
+      internalID: -647866810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2700
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 188f4052e93f7344b80af9b6b2417aa8
+      internalID: -334633369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_39
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 2700
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c813d9eb17bcf7d4aa10822e5a1b67b6
+      internalID: 29258338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_40
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 2700
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc4d4a062a7fc9442a57d85ff293fae8
+      internalID: 1302818651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_41
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 2700
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80c75203754f21440b69376d1ac62304
+      internalID: 776404742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_42
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 2700
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b421ac95716758458057b01f7cf7015
+      internalID: 1104496374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_43
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 2700
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2a832d9f0c0e9241a348da4ce5cc118
+      internalID: 952533458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_44
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 2700
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 629e04a628719c04393afc25cad1b07b
+      internalID: -1272700145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_45
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 2700
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a8cbf49bccc7e34cbc18fe529512f8d
+      internalID: -2125649358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_46
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 2700
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35c36ce0464ea4f4b89d088311dba6f1
+      internalID: -547144547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_47
+      rect:
+        serializedVersion: 2
+        x: 3420
+        y: 2700
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0aceac2efeeb19646ba09ed8dc01f16d
+      internalID: 1235754364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2520
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c65560a84de255149b577b69626ca82e
+      internalID: -1542770469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_49
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 2520
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14693285c21b0804991f14fd11ac51e7
+      internalID: -1375008779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_50
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 2520
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80f33ecd1110de047a20f7599b9efe16
+      internalID: -1414831197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_51
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 2520
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 587584a4159269f458e8920faefc2756
+      internalID: -1113784773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_52
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 2520
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc686a9d42ce9664e881bb494f67ae5d
+      internalID: 185665871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_53
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 2520
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 956f261942c90894296f58f9bb60b42c
+      internalID: 1840706440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_54
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 2520
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52f9516235078514e8e1a32d826e907d
+      internalID: 10045212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_55
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 2520
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef0b6d065c3430e42a033421ced8fbb5
+      internalID: 1179588301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_56
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 2520
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e77212c494532434cbce6c3eed4a0d8c
+      internalID: -1222297971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_57
+      rect:
+        serializedVersion: 2
+        x: 3420
+        y: 2520
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b7f3ba6e417cb64991efe9b49bdfda4
+      internalID: 1847358838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_58
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2340
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ae6bc8840ffe21439c881dedcba538e
+      internalID: -1155865913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_59
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 2340
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2044db5d19a6398418de7eccdbcadc8e
+      internalID: 766116363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_60
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 2340
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00a3e34be1b8c1e47ad201145b830f8d
+      internalID: 558113176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_61
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 2340
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5e1dd5dedc07144dbe2bcd12d4b7928
+      internalID: -905427821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_62
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 2340
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4f764b96dcede44e952b0bfaa768860
+      internalID: 527712053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_63
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 2340
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef554f1016b064641aeb32de1a43da55
+      internalID: 2125670163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_64
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 2340
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf3c62d99cbd4f74ba74773d6fdfcbec
+      internalID: -199113836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_65
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 2340
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a28a259bb9c50546a1e65483f33a8dc
+      internalID: -1488396885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_66
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 2340
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cce8770fe952bff42a93196687d0e480
+      internalID: 487595360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_67
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 2340
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd44707ef53279347a08ec0b5ccc4bf9
+      internalID: 445510782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_68
+      rect:
+        serializedVersion: 2
+        x: 3420
+        y: 2340
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea7d11a2ad52425459df927615b63471
+      internalID: -1945165660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_69
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2160
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c4ae94f1dfc4fb4b92fe9261a52914b
+      internalID: 934098469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_70
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 2160
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2f056e991d7ce548ab5430a97fcd9f2
+      internalID: -788323566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_71
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 2160
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a58a1c83321c4c742a3ff488980e789f
+      internalID: 2016230490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_72
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 2160
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd46042f72aa20c48a3a0cc8222b580e
+      internalID: -2044540802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_73
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 2160
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76e014fe999f05842b584a1a6b6c47fb
+      internalID: 1594014686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_74
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 2160
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 30037d3c846e4b74b86dc8117eb88c27
+      internalID: -602715153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_75
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 2160
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aecc23ec7d0f1d04e8d1ddcdd07307ea
+      internalID: 1057515070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_76
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 2160
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3db141fe83baf364da2a54b317d793a3
+      internalID: -888859033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_77
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 2160
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f36a55fcd5279a4b9aaf197fc8b4edb
+      internalID: -1532568460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_78
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 2160
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7cd2d6bd81f9f44e9a94bf5ce4f6e27
+      internalID: -1450137112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_79
+      rect:
+        serializedVersion: 2
+        x: 3420
+        y: 2160
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fbe5fe7a8c313147bef95f84a8cb9c8
+      internalID: -210595291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_80
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1980
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34193bba06f5fb842aad23a4a46a87cc
+      internalID: -423083409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_81
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 1980
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72336dc74119e53409a80182efc63faf
+      internalID: -312156823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_82
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1980
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68ee82ffa328f8c45add6eac3867c10c
+      internalID: -1718516274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_83
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 1980
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b99ae99a0865cbe4184fddd5751b1968
+      internalID: -1433558403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_84
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1980
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe45009f76a108948bc0c6bbe3b3ba80
+      internalID: 1124568034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_85
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1980
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7be9ab628f6c604da3d44ce81a6a1ed
+      internalID: -1696944824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_86
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1980
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22aa9928b230bcd479a92ff572b61c6c
+      internalID: -645084443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_87
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1980
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d595a87562859964f8a7030df3a4853b
+      internalID: -78302509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_88
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 1980
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83879f144a449bf46b150f9cec54b7ba
+      internalID: 1238458236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_89
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1980
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db0378169b4d4254e9ee5e2a908410e1
+      internalID: 1419025839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_90
+      rect:
+        serializedVersion: 2
+        x: 3420
+        y: 1980
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0a80c6584d1eb8459f7bfed75114f13
+      internalID: 844819041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_91
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1800
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1a0ec6eb87281e4ab5c4b8d294d0d96
+      internalID: -1177764728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_92
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 1800
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdd51a36be284aa4192023fdb2b317b0
+      internalID: 1204395866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_93
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 1800
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c8d1502074d505439e866cf23639dba
+      internalID: -1914460579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_94
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1800
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e37d90399f2634a40a643ccc2623bf0b
+      internalID: -1043167179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_95
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1800
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b40731897cce9294e90dbe9642436002
+      internalID: 2074143962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_96
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 1800
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f36139e42c0f53847b3e2151aae32e30
+      internalID: 2091617704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_97
+      rect:
+        serializedVersion: 2
+        x: 1620
+        y: 1800
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0632a8421e1885b4e988d55d142c040c
+      internalID: -22593994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_98
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 1800
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5491d07b6f7a8eb488938cd55afaecd1
+      internalID: 1455254914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_99
+      rect:
+        serializedVersion: 2
+        x: 3420
+        y: 1800
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa9e807df1d27f049a551070645db24a
+      internalID: -1038395801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_100
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1620
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b29cd1cc87c07945bd9229f8039d2a5
+      internalID: -1256132000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_101
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 1620
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44f35a304d9b9c94287de663f74d804a
+      internalID: -493198011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_102
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1440
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9190a93e6ad41994ba2ac655ccae8522
+      internalID: -2046623760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_103
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 1440
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22f4eec0d9020024a9eb798e4eb76a83
+      internalID: -1539532279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_104
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1260
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd1feda6c9f78d44b87731c681406e69
+      internalID: 1168629872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_105
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 1260
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c35dd6db50cf3646a9ff4150c647dea
+      internalID: -847562600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_106
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 1080
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab5ad0d8ba1ab3b4a94e15a4c422e3c5
+      internalID: -973171105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_107
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 1080
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fc331f29b0799f4a89a46be96378476
+      internalID: 127301447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_108
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4d20f01a7a9151448209ce4a2fcbdbb
+      internalID: 1104663186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_109
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 0
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0025e43aad164746bb7441ab4c84b17
+      internalID: -1533249245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wall_SideView+Door_110
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 0
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d5d6836e67f9d846817eb6042cdbb00
+      internalID: 556477980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 816c90492efd43b45b62998937625ee3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":180.0,"y":180.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Wall_SideView+Door_0: 589603708414052787
+      Wall_SideView+Door_1: -2674409694485038095
+      Wall_SideView+Door_10: -7008309626325111147
+      Wall_SideView+Door_100: -1256132000
+      Wall_SideView+Door_101: -493198011
+      Wall_SideView+Door_102: -2046623760
+      Wall_SideView+Door_103: -1539532279
+      Wall_SideView+Door_104: 1168629872
+      Wall_SideView+Door_105: -847562600
+      Wall_SideView+Door_106: -973171105
+      Wall_SideView+Door_107: 127301447
+      Wall_SideView+Door_108: 1104663186
+      Wall_SideView+Door_109: -1533249245
+      Wall_SideView+Door_11: 225876400545581718
+      Wall_SideView+Door_110: 556477980
+      Wall_SideView+Door_12: -8379396599698429408
+      Wall_SideView+Door_13: 2764701242078744891
+      Wall_SideView+Door_14: 3760384772708149573
+      Wall_SideView+Door_15: 1496629421
+      Wall_SideView+Door_16: -631575018
+      Wall_SideView+Door_17: 1363559378
+      Wall_SideView+Door_18: -871212124
+      Wall_SideView+Door_19: 1712611338
+      Wall_SideView+Door_2: 3063962348663107053
+      Wall_SideView+Door_20: -853776746
+      Wall_SideView+Door_21: -729213256
+      Wall_SideView+Door_22: 559383267
+      Wall_SideView+Door_23: -708333395
+      Wall_SideView+Door_24: 352237038
+      Wall_SideView+Door_25: 1967552266
+      Wall_SideView+Door_26: -692812310
+      Wall_SideView+Door_27: 248991628
+      Wall_SideView+Door_28: 594979472
+      Wall_SideView+Door_29: -376691195
+      Wall_SideView+Door_3: 6329233321697579221
+      Wall_SideView+Door_30: -1141854585
+      Wall_SideView+Door_31: 275854749
+      Wall_SideView+Door_32: -874361144
+      Wall_SideView+Door_33: -1405852028
+      Wall_SideView+Door_34: 680890534
+      Wall_SideView+Door_35: -1961032254
+      Wall_SideView+Door_36: -1896845265
+      Wall_SideView+Door_37: -647866810
+      Wall_SideView+Door_38: -334633369
+      Wall_SideView+Door_39: 29258338
+      Wall_SideView+Door_4: -6857954556109542173
+      Wall_SideView+Door_40: 1302818651
+      Wall_SideView+Door_41: 776404742
+      Wall_SideView+Door_42: 1104496374
+      Wall_SideView+Door_43: 952533458
+      Wall_SideView+Door_44: -1272700145
+      Wall_SideView+Door_45: -2125649358
+      Wall_SideView+Door_46: -547144547
+      Wall_SideView+Door_47: 1235754364
+      Wall_SideView+Door_48: -1542770469
+      Wall_SideView+Door_49: -1375008779
+      Wall_SideView+Door_5: -321849009299732115
+      Wall_SideView+Door_50: -1414831197
+      Wall_SideView+Door_51: -1113784773
+      Wall_SideView+Door_52: 185665871
+      Wall_SideView+Door_53: 1840706440
+      Wall_SideView+Door_54: 10045212
+      Wall_SideView+Door_55: 1179588301
+      Wall_SideView+Door_56: -1222297971
+      Wall_SideView+Door_57: 1847358838
+      Wall_SideView+Door_58: -1155865913
+      Wall_SideView+Door_59: 766116363
+      Wall_SideView+Door_6: 1254004431979798525
+      Wall_SideView+Door_60: 558113176
+      Wall_SideView+Door_61: -905427821
+      Wall_SideView+Door_62: 527712053
+      Wall_SideView+Door_63: 2125670163
+      Wall_SideView+Door_64: -199113836
+      Wall_SideView+Door_65: -1488396885
+      Wall_SideView+Door_66: 487595360
+      Wall_SideView+Door_67: 445510782
+      Wall_SideView+Door_68: -1945165660
+      Wall_SideView+Door_69: 934098469
+      Wall_SideView+Door_7: -8258551484601310826
+      Wall_SideView+Door_70: -788323566
+      Wall_SideView+Door_71: 2016230490
+      Wall_SideView+Door_72: -2044540802
+      Wall_SideView+Door_73: 1594014686
+      Wall_SideView+Door_74: -602715153
+      Wall_SideView+Door_75: 1057515070
+      Wall_SideView+Door_76: -888859033
+      Wall_SideView+Door_77: -1532568460
+      Wall_SideView+Door_78: -1450137112
+      Wall_SideView+Door_79: -210595291
+      Wall_SideView+Door_8: -5653742948002197914
+      Wall_SideView+Door_80: -423083409
+      Wall_SideView+Door_81: -312156823
+      Wall_SideView+Door_82: -1718516274
+      Wall_SideView+Door_83: -1433558403
+      Wall_SideView+Door_84: 1124568034
+      Wall_SideView+Door_85: -1696944824
+      Wall_SideView+Door_86: -645084443
+      Wall_SideView+Door_87: -78302509
+      Wall_SideView+Door_88: 1238458236
+      Wall_SideView+Door_89: 1419025839
+      Wall_SideView+Door_9: -816110285629366321
+      Wall_SideView+Door_90: 844819041
+      Wall_SideView+Door_91: -1177764728
+      Wall_SideView+Door_92: 1204395866
+      Wall_SideView+Door_93: -1914460579
+      Wall_SideView+Door_94: -1043167179
+      Wall_SideView+Door_95: 2074143962
+      Wall_SideView+Door_96: 2091617704
+      Wall_SideView+Door_97: -22593994
+      Wall_SideView+Door_98: 1455254914
+      Wall_SideView+Door_99: -1038395801
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
