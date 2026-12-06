@@ -9,7 +9,7 @@
   ],
   "localisation": {
     "en": {
-      "assets": "..\\Voice"
+      "assets": "../Voice/English"
     }
   },
   "baseLanguage": "en",

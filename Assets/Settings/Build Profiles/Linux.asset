@@ -26,6 +26,9 @@ MonoBehaviour:
     m_path: Assets/Scenes/Menus/MainMenu.unity
     m_guid: bd7706e4a1f0c3c4a89e2382dd26b453
   - m_enabled: 1
+    m_path: Assets/Scenes/Level/Intro.unity
+    m_guid: ee2dbf07c08e4ed4e93b75035753c363
+  - m_enabled: 1
     m_path: Assets/Scenes/Menus/Credits.unity
     m_guid: 4480c43e8395b5e488c6a345f25eb77a
   - m_enabled: 1

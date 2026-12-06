@@ -1,7 +1,7 @@
 {
 "version":3,
 "commands":[
-{"yarnName":"load_scene","definitionName":"global::SceneLoader.LoadScene","fileName":"ProjectC\\Assets\\Scripts\\Dialogue Auto Scene Switch.cs","language":"csharp","async":false,"containsErrors":false,"location":{"start":{"line":7,"character":23},"end":{"line":7,"character":32}},"parameters":[{"name":"sceneName","isParamsArray":false,"type":"string"}]}
+{"yarnName":"load_scene","definitionName":"global::SceneLoader.LoadScene","fileName":"ProjectC/Assets/Scripts/Dialogue Auto Scene Switch.cs","language":"csharp","async":false,"containsErrors":false,"location":{"start":{"line":7,"character":23},"end":{"line":7,"character":32}},"parameters":[{"name":"sceneName","isParamsArray":false,"type":"string"}]}
 ],
 "functions":[
 
