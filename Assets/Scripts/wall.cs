@@ -4,7 +4,6 @@ using UnityEngine;
 public class wall : MonoBehaviour
 {
     [SerializeField] private int requiredCollectable = 2;
-    [SerializeField] private float delay = 0.5f;
     private AudioSource _source;
     private int collected;
 
@@ -25,7 +24,7 @@ public class wall : MonoBehaviour
 
     public IEnumerator OpenWall()
     {
-        yield return new WaitForSeconds(delay);
+        yield return null;
         _source.Play();
         GetComponent<SpriteRenderer>().enabled = false;
         GetComponent<Collider2D>().enabled = false;
