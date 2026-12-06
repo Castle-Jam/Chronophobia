@@ -369,14 +369,6 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3134538050959366933, guid: ad8bc421eb13893cd849df9cc054ff2a, type: 3}
-      propertyPath: gravity
-      value: 0.1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3134538050959366933, guid: ad8bc421eb13893cd849df9cc054ff2a, type: 3}
-      propertyPath: maxYVelocity
-      value: 10
-      objectReference: {fileID: 0}
-    - target: {fileID: 3134538050959366933, guid: ad8bc421eb13893cd849df9cc054ff2a, type: 3}
       propertyPath: shatteredChandelierTilemapLayer
       value: 
       objectReference: {fileID: 791447473}
