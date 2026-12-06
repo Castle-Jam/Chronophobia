@@ -1,34 +1,24 @@
 using UnityEngine;
-using Player;
 
-public class CollisionDetector : MonoBehaviour
+namespace Player
 {
-    private BoxCollider2D box;
-    public CollisionDetection CollisionDetection { get; set; }
-    private PlayerMovement _playerMovement;
-
-
-    public CollisionDetector()
+    public class PlayerCollect : MonoBehaviour
     {
-        CollisionDetection = new CollisionDetection(_playerMovement);
-    }
+        private BoxCollider2D _boxCollider;
 
-
-    private void Awake()
-    {
-        box = GetComponent<BoxCollider2D>();
-    }
-    void Update()
-    {
-        Collider2D[] hits = Physics2D.OverlapBoxAll(box.bounds.center, box.bounds.size, 0f);
-
-        foreach (Collider2D hit in hits)
+        private void Awake()
         {
-            // breakableFloor b = hit.GetCom
-            collectable c = hit.GetComponent<collectable>();
-            if(c != null)
+            _boxCollider = GetComponent<BoxCollider2D>();
+        }
+
+        void Update()
+        {
+            var hits = Physics2D.OverlapBoxAll(_boxCollider.bounds.center, _boxCollider.bounds.size, 0f);
+
+            foreach (var hit in hits)
             {
-                c.Collect(gameObject);
+                var collectableHit = hit.GetComponent<collectable>();
+                if (collectableHit != null) collectableHit.Collect();
             }
         }
     }
